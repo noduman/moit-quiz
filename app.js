@@ -43,6 +43,7 @@
     progressBar: document.getElementById("progressBar"),
     questionIdLabel: document.getElementById("questionIdLabel"),
     questionText: document.getElementById("questionText"),
+    questionDiagram: document.getElementById("questionDiagram"),
     optionsList: document.getElementById("optionsList"),
     feedbackBar: document.getElementById("feedbackBar"),
     feedbackIcon: document.getElementById("feedbackIcon"),
@@ -337,6 +338,74 @@
     renderCurrentQuestion();
   }
 
+  const VENN_SVGS = {
+    union: `<svg viewBox="0 0 260 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Диаграмма Венна">
+      <circle cx="95" cy="60" r="46" fill="#cbd5e1" stroke="#0f172a" stroke-width="2"/>
+      <circle cx="165" cy="60" r="46" fill="#cbd5e1" stroke="#0f172a" stroke-width="2"/>
+      <circle cx="95" cy="60" r="46" fill="none" stroke="#0f172a" stroke-width="2"/>
+      <text x="68" y="65" font-size="18" font-weight="600" fill="#0f172a">A</text>
+      <text x="180" y="65" font-size="18" font-weight="600" fill="#0f172a">B</text>
+    </svg>`,
+    intersection: `<svg viewBox="0 0 260 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Диаграмма Венна">
+      <defs>
+        <clipPath id="clipA_int"><circle cx="95" cy="60" r="46"/></clipPath>
+      </defs>
+      <circle cx="95" cy="60" r="46" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+      <circle cx="165" cy="60" r="46" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+      <circle cx="165" cy="60" r="46" fill="#cbd5e1" clip-path="url(#clipA_int)"/>
+      <circle cx="95" cy="60" r="46" fill="none" stroke="#0f172a" stroke-width="2"/>
+      <circle cx="165" cy="60" r="46" fill="none" stroke="#0f172a" stroke-width="2"/>
+      <text x="68" y="65" font-size="18" font-weight="600" fill="#0f172a">A</text>
+      <text x="180" y="65" font-size="18" font-weight="600" fill="#0f172a">B</text>
+    </svg>`,
+    diff_ab: `<svg viewBox="0 0 260 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Диаграмма Венна">
+      <defs>
+        <mask id="maskDiffAB">
+          <rect width="260" height="120" fill="white"/>
+          <circle cx="165" cy="60" r="46" fill="black"/>
+        </mask>
+      </defs>
+      <circle cx="95" cy="60" r="46" fill="#cbd5e1" mask="url(#maskDiffAB)"/>
+      <circle cx="95" cy="60" r="46" fill="none" stroke="#0f172a" stroke-width="2"/>
+      <circle cx="165" cy="60" r="46" fill="none" stroke="#0f172a" stroke-width="2"/>
+      <text x="68" y="65" font-size="18" font-weight="600" fill="#0f172a">A</text>
+      <text x="180" y="65" font-size="18" font-weight="600" fill="#0f172a">B</text>
+    </svg>`,
+    complement_a: `<svg viewBox="0 0 260 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Диаграмма Венна">
+      <rect x="20" y="10" width="220" height="100" fill="#cbd5e1" stroke="#0f172a" stroke-width="2"/>
+      <circle cx="130" cy="60" r="38" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+      <text x="124" y="66" font-size="18" font-weight="600" fill="#0f172a">A</text>
+    </svg>`,
+    diff_ab_box: `<svg viewBox="0 0 260 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Диаграмма Венна">
+      <defs>
+        <pattern id="hatchAB" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <line x1="0" y1="0" x2="0" y2="8" stroke="#0f172a" stroke-width="2"/>
+        </pattern>
+        <mask id="maskDiffBox">
+          <rect width="260" height="120" fill="white"/>
+          <circle cx="160" cy="60" r="40" fill="black"/>
+        </mask>
+      </defs>
+      <rect x="18" y="10" width="224" height="100" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+      <circle cx="100" cy="60" r="40" fill="url(#hatchAB)" mask="url(#maskDiffBox)"/>
+      <circle cx="100" cy="60" r="40" fill="none" stroke="#0f172a" stroke-width="2"/>
+      <circle cx="160" cy="60" r="40" fill="none" stroke="#0f172a" stroke-width="2"/>
+      <text x="74" y="66" font-size="18" font-weight="600" fill="#0f172a">A</text>
+      <text x="174" y="66" font-size="18" font-weight="600" fill="#0f172a">B</text>
+    </svg>`,
+    intersection_box: `<svg viewBox="0 0 260 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Диаграмма Венна">
+      <defs>
+        <clipPath id="clipBoxInt"><circle cx="100" cy="60" r="40"/></clipPath>
+      </defs>
+      <rect x="18" y="10" width="224" height="100" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+      <circle cx="160" cy="60" r="40" fill="#cbd5e1" clip-path="url(#clipBoxInt)"/>
+      <circle cx="100" cy="60" r="40" fill="none" stroke="#0f172a" stroke-width="2"/>
+      <circle cx="160" cy="60" r="40" fill="none" stroke="#0f172a" stroke-width="2"/>
+      <text x="74" y="66" font-size="18" font-weight="600" fill="#0f172a">A</text>
+      <text x="174" y="66" font-size="18" font-weight="600" fill="#0f172a">B</text>
+    </svg>`,
+  };
+
   function renderCurrentQuestion() {
     if (!activeSession || activeSession.index >= activeSession.items.length) {
       finishQuiz();
@@ -365,6 +434,14 @@
 
     el.questionIdLabel.textContent = `Вопрос #${q.id}`;
     el.questionText.textContent = q.question;
+
+    if (q.diagram && VENN_SVGS[q.diagram]) {
+      el.questionDiagram.innerHTML = VENN_SVGS[q.diagram];
+      el.questionDiagram.classList.remove("hidden");
+    } else {
+      el.questionDiagram.innerHTML = "";
+      el.questionDiagram.classList.add("hidden");
+    }
 
     el.optionsList.innerHTML = "";
     const wasAnswered = activeSession.answered;
