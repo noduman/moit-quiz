@@ -6,7 +6,7 @@
     <title>Тесты — МОИТ (Математика)</title>
     <meta
       name="description"
-      content="Интерактивные тесты по математике / МОИТ (328 рабочих вопросов из 365) с перемешиванием, режимом без повторов, подсветкой ответов и списком работы над ошибками."
+      content="Интерактивные тесты по математике / МОИТ (все 365 вопросов, с восстановленными формулами и диаграммами Венна)."
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -55,14 +55,14 @@
             <span class="eyebrow">Тренажёр МОИТ • 2026</span>
             <h1>Тесты по математике</h1>
             <p class="muted" id="totalQuestionsInfo">
-              Загружено 328 вопросов с вариантами ответов.
+              Загружено 365 вопросов с вариантами ответов.
             </p>
           </div>
 
           <div class="stats-grid">
             <div class="stat-box">
               <span class="stat-label">Всего вопросов</span>
-              <span class="stat-value" id="statTotal">328</span>
+              <span class="stat-value" id="statTotal">365</span>
             </div>
             <div class="stat-box">
               <span class="stat-label">В списке ошибок</span>
@@ -97,7 +97,7 @@
               </label>
               <div class="cycle-status" id="cycleStatusRow">
                 <div class="cycle-status-top">
-                  <span class="muted small" id="cycleStatusText">Пройдено без повторов: 0 из 328 (осталось 328)</span>
+                  <span class="muted small" id="cycleStatusText">Пройдено без повторов: 0 из 365 (осталось 365)</span>
                   <button class="text-btn hidden" id="resetCycleBtn" type="button">Сбросить</button>
                 </div>
                 <div class="cycle-track" aria-hidden="true">
@@ -108,7 +108,7 @@
           </div>
 
           <p class="note-banner">
-            ℹ️ Из исходных 365 вопросов исключены 37, у которых при экспорте пропал текст вопроса или формула правильного ответа.
+            ✓ Все 365 вопросов восстановлены по исходному Word-документу (включая формулы и 6 диаграмм Эйлера–Венна).
           </p>
 
           <div class="actions-stack">
@@ -129,7 +129,7 @@
           <div class="quiz-header">
             <div class="quiz-meta">
               <span class="mode-tag" id="modeTag">Основной тест</span>
-              <span class="muted" id="progressText">Вопрос 1 из 328</span>
+              <span class="muted" id="progressText">Вопрос 1 из 365</span>
             </div>
             <div class="score-pills">
               <span class="mini-pill correct" title="Верно">✓ <span id="liveCorrect">0</span></span>
@@ -144,6 +144,7 @@
           <div class="question-block">
             <div class="question-id muted" id="questionIdLabel">Вопрос #1</div>
             <h2 class="question-text" id="questionText"></h2>
+            <div class="diagram-box hidden" id="questionDiagram"></div>
           </div>
 
           <div class="options-list" id="optionsList"></div>
