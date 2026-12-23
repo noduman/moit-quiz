@@ -1,0 +1,8390 @@
+[
+  {
+    "id": 1,
+    "question": "Множество А называется подмножеством множества В, если",
+    "options": [
+      {
+        "text": "Всякий элемент из А является элементом из В",
+        "isCorrect": true
+      },
+      {
+        "text": "Множество В больше множества А",
+        "isCorrect": false
+      },
+      {
+        "text": "Всякий элемент из В является элементом из А",
+        "isCorrect": false
+      },
+      {
+        "text": "А принадлежит В",
+        "isCorrect": false
+      },
+      {
+        "text": "Нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Множества А и В равны, если",
+    "options": [
+      {
+        "text": "и",
+        "isCorrect": true
+      },
+      {
+        "text": "А=В, В=А",
+        "isCorrect": false
+      },
+      {
+        "text": "Нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Объединение множеств А и В – это множество, состоящее",
+    "options": [
+      {
+        "text": "из всех элементов исходных множеств A и B вместе",
+        "isCorrect": true
+      },
+      {
+        "text": "из тех элементов множества А, которые не принадлежат В",
+        "isCorrect": false
+      },
+      {
+        "text": "из тех элементов, которые находятся либо в множестве А, либо в множестве В, но не в обоих",
+        "isCorrect": false
+      },
+      {
+        "text": "из тех элементов множества В, которые не принадлежат А",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Пересечением множеств А и В называется множество, состоящее",
+    "options": [
+      {
+        "text": "из тех элементов, которые одновременно принадлежат как множеству А, так и множеству В",
+        "isCorrect": true
+      },
+      {
+        "text": "из тех элементов множества А, которые не принадлежат В",
+        "isCorrect": false
+      },
+      {
+        "text": "из всех элементов множеств А и В",
+        "isCorrect": false
+      },
+      {
+        "text": "из тех элементов множества В, которые не принадлежат А",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Разностью множеств А и В называется множество, состоящее",
+    "options": [
+      {
+        "text": "из тех элементов множества А, которые не принадлежат В",
+        "isCorrect": true
+      },
+      {
+        "text": "из тех элементов, которые принадлежат как множеству А, так и множеству В",
+        "isCorrect": false
+      },
+      {
+        "text": "из всех элементов множеств А и В",
+        "isCorrect": false
+      },
+      {
+        "text": "из тех элементов множества В, которые не принадлежат А",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Отношения, которые используются для определения каких-то взаимосвязей, которыми характеризуются пары элементов во множестве М называются",
+    "options": [
+      {
+        "text": "бинарными",
+        "isCorrect": true
+      },
+      {
+        "text": "п-местными",
+        "isCorrect": false
+      },
+      {
+        "text": "эквивалентными",
+        "isCorrect": false
+      },
+      {
+        "text": "унарными",
+        "isCorrect": false
+      },
+      {
+        "text": "тернарными",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Отношением эквивалентности называют",
+    "options": [
+      {
+        "text": "Бинарное отношение, если оно рефлексивно, транзитивно и симметрично",
+        "isCorrect": true
+      },
+      {
+        "text": "Бинарное отношение, если оно рефлексивно",
+        "isCorrect": false
+      },
+      {
+        "text": "Унарное отношение, если оно рефлексивно, транзитивно и симметрично",
+        "isCorrect": false
+      },
+      {
+        "text": "Бинарное отношение, если оно симметрично",
+        "isCorrect": false
+      },
+      {
+        "text": "Бинарное отношение, если оно транзитивно и симметрично",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Укажите, какое из отношений является эквивалентным.",
+    "options": [
+      {
+        "text": "Жить в одном городе",
+        "isCorrect": true
+      },
+      {
+        "text": "Быть делителем",
+        "isCorrect": false
+      },
+      {
+        "text": "Быть сыном",
+        "isCorrect": false
+      },
+      {
+        "text": "Быть начальником",
+        "isCorrect": false
+      },
+      {
+        "text": "Быть моложе",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Укажите, какое из отношений является эквивалентным",
+    "options": [
+      {
+        "text": "Быть равным",
+        "isCorrect": true
+      },
+      {
+        "text": "Быть частью",
+        "isCorrect": false
+      },
+      {
+        "text": "Быть подчиненным",
+        "isCorrect": false
+      },
+      {
+        "text": "Быть отцом",
+        "isCorrect": false
+      },
+      {
+        "text": "Быть меньше",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Отношение «быть начальником» является",
+    "options": [
+      {
+        "text": "Не рефлексивным, не симметричным, транзитивным",
+        "isCorrect": true
+      },
+      {
+        "text": "Рефлексивным, симметричным, транзитивным",
+        "isCorrect": false
+      },
+      {
+        "text": "Не рефлексивным, не симметричным, не транзитивным",
+        "isCorrect": false
+      },
+      {
+        "text": "Рефлексивным, не симметричным, не транзитивным",
+        "isCorrect": false
+      },
+      {
+        "text": "Не рефлексивным, симметричным, транзитивным",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Множества, равномощные множеству натуральных чисел, называются",
+    "options": [
+      {
+        "text": "Счетными",
+        "isCorrect": true
+      },
+      {
+        "text": "Континуальными",
+        "isCorrect": false
+      },
+      {
+        "text": "Пустыми",
+        "isCorrect": false
+      },
+      {
+        "text": "Подмножествами данного множества",
+        "isCorrect": false
+      },
+      {
+        "text": "Натуральными",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Множества, равномощные множеству вещественных чисел, называются",
+    "options": [
+      {
+        "text": "Континуальными",
+        "isCorrect": true
+      },
+      {
+        "text": "Счетными",
+        "isCorrect": false
+      },
+      {
+        "text": "Пустыми",
+        "isCorrect": false
+      },
+      {
+        "text": "Подмножествами данного множества",
+        "isCorrect": false
+      },
+      {
+        "text": "Действительными",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Конъюнкцией двух высказываний называется высказывание",
+    "options": [
+      {
+        "text": "Истинно, когда оба высказывания истинны",
+        "isCorrect": true
+      },
+      {
+        "text": "Истинно, когда оба высказывания ложны",
+        "isCorrect": false
+      },
+      {
+        "text": "Ложно, когда оба высказывания истинны",
+        "isCorrect": false
+      },
+      {
+        "text": "Истинно, когда одно из высказываний истинно",
+        "isCorrect": false
+      },
+      {
+        "text": "истинно, когда одно высказывание ложно",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Дизъюнкцией двух высказываний называется высказывание",
+    "options": [
+      {
+        "text": "Ложное, когда оба высказывания ложны",
+        "isCorrect": true
+      },
+      {
+        "text": "Истинное, когда оба высказывания ложны",
+        "isCorrect": false
+      },
+      {
+        "text": "Ложное, когда оба высказывания истинны",
+        "isCorrect": false
+      },
+      {
+        "text": "Ложное, когда одно из высказываний истинно",
+        "isCorrect": false
+      },
+      {
+        "text": "Нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Импликацией двух высказываний называется высказывание",
+    "options": [
+      {
+        "text": "Ложное, когда Р- истинно, а Q- ложно",
+        "isCorrect": true
+      },
+      {
+        "text": "Истинное, когда Р- истинно, а Q- ложно",
+        "isCorrect": false
+      },
+      {
+        "text": "Ложное, когда Р- ложно, а Q- истинно",
+        "isCorrect": false
+      },
+      {
+        "text": "Ложное, когда Р- истинно, а Q- истинно",
+        "isCorrect": false
+      },
+      {
+        "text": "Ложное, когда Р- ложно, а Q- ложно",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Укажите множество, являющееся пересечением множеств В={1,2,3} и A={1,3,5,6}",
+    "options": [
+      {
+        "text": "{1,3}",
+        "isCorrect": true
+      },
+      {
+        "text": "{1,2,3,4,5,6}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2,3}",
+        "isCorrect": false
+      },
+      {
+        "text": "{5,6}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Укажите множество, являющееся объединением множеств В={10,20,30} и A={1,2,3}",
+    "options": [
+      {
+        "text": "{1,2,3,10,20,30}",
+        "isCorrect": true
+      },
+      {
+        "text": "{1-30}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2,3}",
+        "isCorrect": false
+      },
+      {
+        "text": "Нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Укажите множество, являющееся объединением множеств В={1,2,3} и A={1,3,5,6}",
+    "options": [
+      {
+        "text": "{1,2,3,5,6}",
+        "isCorrect": true
+      },
+      {
+        "text": "{1,2,3,4,5,6}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1-6}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2,5,6}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "question": "СДНФ - это формула, имеющая вид",
+    "options": [
+      {
+        "text": "дизъюнкции элементарных конъюнкций",
+        "isCorrect": true
+      },
+      {
+        "text": "конъюнкции элементарных дизъюнкций",
+        "isCorrect": false
+      },
+      {
+        "text": "двойного отрицания дизъюнкции",
+        "isCorrect": false
+      },
+      {
+        "text": "двойного отрицания конъюнкции",
+        "isCorrect": false
+      },
+      {
+        "text": "элементарных дизъюнкции",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "question": "СКНФ – это формула, имеющая вид",
+    "options": [
+      {
+        "text": "конъюнкции элементарных дизъюнкций",
+        "isCorrect": true
+      },
+      {
+        "text": "дизъюнкции элементарных конъюнкций",
+        "isCorrect": false
+      },
+      {
+        "text": "двойного отрицания дизъюнкции",
+        "isCorrect": false
+      },
+      {
+        "text": "двойного отрицания конъюнкции",
+        "isCorrect": false
+      },
+      {
+        "text": "элементарных конъюнкций",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Ребра, инцидентные одной и той же паре вершин графа, называются",
+    "options": [
+      {
+        "text": "кратными",
+        "isCorrect": true
+      },
+      {
+        "text": "полными",
+        "isCorrect": false
+      },
+      {
+        "text": "ориентированными",
+        "isCorrect": false
+      },
+      {
+        "text": "пустыми",
+        "isCorrect": false
+      },
+      {
+        "text": "множественными",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Количество ребер, инцидентных вершине графа, называется",
+    "options": [
+      {
+        "text": "степенью вершины",
+        "isCorrect": true
+      },
+      {
+        "text": "суммой ребер",
+        "isCorrect": false
+      },
+      {
+        "text": "локальной степенью ребер",
+        "isCorrect": false
+      },
+      {
+        "text": "дополнением",
+        "isCorrect": false
+      },
+      {
+        "text": "показатель",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Какой вклад дает петля в степень вершины графа",
+    "options": [
+      {
+        "text": "2",
+        "isCorrect": true
+      },
+      {
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "text": "3",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "question": "Эйлеров цикл- это",
+    "options": [
+      {
+        "text": "замкнутый путь в графе, который проходит через каждое ребро графа ровно по одному разу и возвращается в начальную вершину.",
+        "isCorrect": true
+      },
+      {
+        "text": "замкнутый маршрут в графе, который проходит через каждую вершину ровно по одному разу и возвращается в исходную.",
+        "isCorrect": false
+      },
+      {
+        "text": "замкнутый путь в графе, который проходит через все рёбра графа, но не обязательно возвращается в начальную вершину.",
+        "isCorrect": false
+      },
+      {
+        "text": "незамкнутый путь в графе, проходящий через каждое ребро ровно один раз и соединяющий две разные вершины.",
+        "isCorrect": false
+      },
+      {
+        "text": "Маршрут в графе, который проходит по всем рёбрам без ограничений, начинаясь и заканчиваясь в одной вершине.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Упростить формулу",
+    "options": [
+      {
+        "text": "x∨z",
+        "isCorrect": true
+      },
+      {
+        "text": "x∨y",
+        "isCorrect": false
+      },
+      {
+        "text": "y∨z",
+        "isCorrect": false
+      },
+      {
+        "text": "x∨z∨y",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Чему равно выражение 1?",
+    "options": [
+      {
+        "text": "х",
+        "isCorrect": true
+      },
+      {
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "text": "xx",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Чему равно выражение 0?",
+    "options": [
+      {
+        "text": "0",
+        "isCorrect": true
+      },
+      {
+        "text": "Х",
+        "isCorrect": false
+      },
+      {
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "text": "xx",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Чему равно выражение ?",
+    "options": [
+      {
+        "text": "1",
+        "isCorrect": true
+      },
+      {
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "text": "х",
+        "isCorrect": false
+      },
+      {
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "text": "0",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Чему равно выражение x∨0?",
+    "options": [
+      {
+        "text": "х",
+        "isCorrect": true
+      },
+      {
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "text": "0",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Расстоянием между вершинами v1 и v2 графа называется",
+    "options": [
+      {
+        "text": "Минимальная длина простой цепи с началом v1 и концом v2",
+        "isCorrect": true
+      },
+      {
+        "text": "Максимальная длина простой цепи с началом v1 и концом v2",
+        "isCorrect": false
+      },
+      {
+        "text": "Число вершин, через которые проходит цепь с началом v1 и концом v2",
+        "isCorrect": false
+      },
+      {
+        "text": "Число ребер, через которые проходит цепь с началом v1 и концом v2",
+        "isCorrect": false
+      },
+      {
+        "text": "Максимальная длина цепи с началом v1 и концом v2",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "question": "В н-графе число вершин нечетной степени",
+    "options": [
+      {
+        "text": "Четно",
+        "isCorrect": true
+      },
+      {
+        "text": "Нечетно",
+        "isCorrect": false
+      },
+      {
+        "text": "Равно числу вершин, имеющих четную степень",
+        "isCorrect": false
+      },
+      {
+        "text": "Равно числу инцидентных данным вершинам ребер",
+        "isCorrect": false
+      },
+      {
+        "text": "Может быть каким угодно",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Совершенной КНФ называется",
+    "options": [
+      {
+        "text": "КНФ, каждая элементарная дизъюнкция которой содержит все переменные",
+        "isCorrect": true
+      },
+      {
+        "text": "КНФ, каждая элементарная конъюнкция которой содержит все переменные",
+        "isCorrect": false
+      },
+      {
+        "text": "КНФ, содержащая все переменные",
+        "isCorrect": false
+      },
+      {
+        "text": "КНФ, содержащая все отрицания переменных",
+        "isCorrect": false
+      },
+      {
+        "text": "КНФ, содержащая все отрицания переменных или сами переменные",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "question": "Решите уравнение =0",
+    "options": [
+      {
+        "text": "x=0,y=0",
+        "isCorrect": true
+      },
+      {
+        "text": "x=1,y=0",
+        "isCorrect": false
+      },
+      {
+        "text": "x=0,y=1",
+        "isCorrect": false
+      },
+      {
+        "text": "x=1,y=1",
+        "isCorrect": false
+      },
+      {
+        "text": "x=y",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Решите уравнение xy=1",
+    "options": [
+      {
+        "text": "x=1,y=1",
+        "isCorrect": true
+      },
+      {
+        "text": "x=1,y=0",
+        "isCorrect": false
+      },
+      {
+        "text": "x=0,y=1",
+        "isCorrect": false
+      },
+      {
+        "text": "x=0,y=0",
+        "isCorrect": false
+      },
+      {
+        "text": "x=y",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "question": "Решите уравнение",
+    "options": [
+      {
+        "text": "x=0,y=1",
+        "isCorrect": true
+      },
+      {
+        "text": "x=1,y=0",
+        "isCorrect": false
+      },
+      {
+        "text": "x=1,y=1",
+        "isCorrect": false
+      },
+      {
+        "text": "x=0,y=0",
+        "isCorrect": false
+      },
+      {
+        "text": "x=y",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "question": "Решить уравнение",
+    "options": [
+      {
+        "text": "x=0, y=0",
+        "isCorrect": true
+      },
+      {
+        "text": "x=1, y=0",
+        "isCorrect": false
+      },
+      {
+        "text": "x=0, y=1",
+        "isCorrect": false
+      },
+      {
+        "text": "x=1, y=1",
+        "isCorrect": false
+      },
+      {
+        "text": "не имеет решений",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "question": "Решить уравнение",
+    "options": [
+      {
+        "text": "не имеет решений",
+        "isCorrect": true
+      },
+      {
+        "text": "x=1, y=0",
+        "isCorrect": false
+      },
+      {
+        "text": "x=0, y=1",
+        "isCorrect": false
+      },
+      {
+        "text": "x=1, y=1",
+        "isCorrect": false
+      },
+      {
+        "text": "x=0, y=0",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "question": "Решить уравнение",
+    "options": [
+      {
+        "text": "x=1, y=1",
+        "isCorrect": true
+      },
+      {
+        "text": "x=1, y=0",
+        "isCorrect": false
+      },
+      {
+        "text": "x=0, y=1",
+        "isCorrect": false
+      },
+      {
+        "text": "x=0, y=0",
+        "isCorrect": false
+      },
+      {
+        "text": "не имеет решений",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "question": "Отношением нестрогого порядка называют бинарное отношение, если оно",
+    "options": [
+      {
+        "text": "Рефлексивно, антисимметрично, транзитивно",
+        "isCorrect": true
+      },
+      {
+        "text": "Рефлексивно",
+        "isCorrect": false
+      },
+      {
+        "text": "Антирефлексивно",
+        "isCorrect": false
+      },
+      {
+        "text": "Антирефлексивно, антисимметрично, транзитивно",
+        "isCorrect": false
+      },
+      {
+        "text": "Транзитивно",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "question": "Отношением строгого порядка называют бинарное отношение, если оно",
+    "options": [
+      {
+        "text": "Антирефлексивно, антисимметрично, транзитивно",
+        "isCorrect": true
+      },
+      {
+        "text": "Рефлексивно",
+        "isCorrect": false
+      },
+      {
+        "text": "Антирефлексивно",
+        "isCorrect": false
+      },
+      {
+        "text": "Рефлексивно, антисимметрично, транзитивно",
+        "isCorrect": false
+      },
+      {
+        "text": "Транзитивно",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "question": "Выберите отношение нестрогого порядка",
+    "options": [
+      {
+        "text": "Быть не старше",
+        "isCorrect": true
+      },
+      {
+        "text": "Быть старше",
+        "isCorrect": false
+      },
+      {
+        "text": "Быть моложе",
+        "isCorrect": false
+      },
+      {
+        "text": "Быть потомком",
+        "isCorrect": false
+      },
+      {
+        "text": "Быть сыном",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "question": "Повествовательное предложение, о котором имеет смысл говорить, что оно истинно или ложно называется",
+    "options": [
+      {
+        "text": "Высказыванием",
+        "isCorrect": true
+      },
+      {
+        "text": "Импликацией",
+        "isCorrect": false
+      },
+      {
+        "text": "Тавтологией",
+        "isCorrect": false
+      },
+      {
+        "text": "Тождественной",
+        "isCorrect": false
+      },
+      {
+        "text": "Конъюнкцией",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "question": "Формула называется общезначимой, если она",
+    "options": [
+      {
+        "text": "Тождественно истинна в любой области",
+        "isCorrect": true
+      },
+      {
+        "text": "Истинна",
+        "isCorrect": false
+      },
+      {
+        "text": "Ложна",
+        "isCorrect": false
+      },
+      {
+        "text": "Тождественно ложна в любой области",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "question": "Как определил Георг Кантор понятие «множество»?",
+    "options": [
+      {
+        "text": "множество—совокупность объектов произвольной природы, которая рассматривается как единое целое",
+        "isCorrect": true
+      },
+      {
+        "text": "множество—это набор элементов",
+        "isCorrect": false
+      },
+      {
+        "text": "множество—это совокупность объектов, объединенных по какому-либо признаку",
+        "isCorrect": false
+      },
+      {
+        "text": "множество—это некоторый набор объектов, обладающих общим свойством",
+        "isCorrect": false
+      },
+      {
+        "text": "множество—это совокупность всех объектов, которые могут только быть",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "question": "Объединением множеств А и В называется:",
+    "options": [
+      {
+        "text": "множество С=, состоящее из элементов, принадлежащих хотя бы одному из множеств А или В",
+        "isCorrect": true
+      },
+      {
+        "text": "множество С=, состоящее из элементов, принадлежащих одновременно и А и В",
+        "isCorrect": false
+      },
+      {
+        "text": "множество С=А\\В, элементы которого принадлежат множеству А и не принадлежат множеству В",
+        "isCorrect": false
+      },
+      {
+        "text": "множество С=В\\А, элементы которого принадлежат множеству В и не принадлежат множеству А",
+        "isCorrect": false
+      },
+      {
+        "text": "множество С=А\\ВВ\\А, элементы которого принадлежат только одному из множеств А или В",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "question": "Симметрической разностью множеств А и В называется:",
+    "options": [
+      {
+        "text": "множество С=А\\ВВ\\А, элементы которого принадлежат только одному из множеств А или В",
+        "isCorrect": true
+      },
+      {
+        "text": "множество С=, состоящее из элементов, принадлежащих одновременно и А и В",
+        "isCorrect": false
+      },
+      {
+        "text": "множество С=, состоящее из элементов, принадлежащих хотя бы одному из множеств А или В",
+        "isCorrect": false
+      },
+      {
+        "text": "множество С=А\\В, элементы которого принадлежат множеству А и не принадлежат множеству В",
+        "isCorrect": false
+      },
+      {
+        "text": "множество С=В\\А, элементы которого принадлежат множеству В и не принадлежат множеству А",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "question": "Чему равно пересечение множеств А={a,b,c,d,e,f}и B={a,c,e,g,k}?",
+    "options": [
+      {
+        "text": "{a,c,e}",
+        "isCorrect": true
+      },
+      {
+        "text": "{a,d,f}",
+        "isCorrect": false
+      },
+      {
+        "text": "{e,k}",
+        "isCorrect": false
+      },
+      {
+        "text": "{a,b,c,d,e,f,g,k}",
+        "isCorrect": false
+      },
+      {
+        "text": "{b,d,f}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "question": "А={a,b,c,d,e,f}, B={a,c,e,g,k}. Чему равна разность А\\В:",
+    "options": [
+      {
+        "text": "{b,d,f}",
+        "isCorrect": true
+      },
+      {
+        "text": "{a,d,f}",
+        "isCorrect": false
+      },
+      {
+        "text": "{e,k}",
+        "isCorrect": false
+      },
+      {
+        "text": "{a,b,c,d,e,f,g,k}",
+        "isCorrect": false
+      },
+      {
+        "text": "{a,c,e}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "question": "А={x| 13}, B={y| }. Найти множество С, равное пересечению множеств А и В:",
+    "options": [
+      {
+        "text": "C={x| }",
+        "isCorrect": true
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "question": "А={x| 13}, B={y| }. Найти множество С=В\\А:",
+    "options": [
+      {
+        "text": "C={x| }",
+        "isCorrect": true
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "question": "Обратным отношением для бинарного отношения называется отношение:",
+    "options": [
+      {
+        "text": "={<x,y>| <y,x> }",
+        "isCorrect": true
+      },
+      {
+        "text": "={x| y, что <y,x> }",
+        "isCorrect": false
+      },
+      {
+        "text": "={x| y, что < x ,y > }",
+        "isCorrect": false
+      },
+      {
+        "text": "={<x,y>| <x,y> }",
+        "isCorrect": false
+      },
+      {
+        "text": "={<x,y>| <y,x> }",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "question": "Бинарное отношение на Х называется рефлексивным, если:",
+    "options": [
+      {
+        "text": "выполняется",
+        "isCorrect": true
+      },
+      {
+        "text": "из",
+        "isCorrect": false
+      },
+      {
+        "text": "из и",
+        "isCorrect": false
+      },
+      {
+        "text": "из и",
+        "isCorrect": false
+      },
+      {
+        "text": "из и",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "question": "Бинарное отношение на Х называется антисимметричным, если:",
+    "options": [
+      {
+        "text": ", что и",
+        "isCorrect": true
+      },
+      {
+        "text": "из",
+        "isCorrect": false
+      },
+      {
+        "text": "из и",
+        "isCorrect": false
+      },
+      {
+        "text": "из и",
+        "isCorrect": false
+      },
+      {
+        "text": "выполняется",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "question": "Бинарное отношение на Х называется отношением эквивалентности, если:",
+    "options": [
+      {
+        "text": "- рефлексивно, симметрично и транзитивно",
+        "isCorrect": true
+      },
+      {
+        "text": "- рефлексивно, антисимметрично и транзитивно",
+        "isCorrect": false
+      },
+      {
+        "text": "- рефлексивно",
+        "isCorrect": false
+      },
+      {
+        "text": "- рефлексивно и симметрично",
+        "isCorrect": false
+      },
+      {
+        "text": "- симметрично и транзитивно",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "question": "Бинарное отношение на Х называется отношением строгого порядка, если:",
+    "options": [
+      {
+        "text": "- антирефлексивно, антисимметрично и транзитивно",
+        "isCorrect": true
+      },
+      {
+        "text": "- рефлексивно, антисимметрично и транзитивно",
+        "isCorrect": false
+      },
+      {
+        "text": "- рефлексивно",
+        "isCorrect": false
+      },
+      {
+        "text": "- рефлексивно и симметрично",
+        "isCorrect": false
+      },
+      {
+        "text": "- рефлексивно, симметрично и транзитивно",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "question": "Отрицанием высказывания Р называется высказывание",
+    "options": [
+      {
+        "text": "истинное, если Р ложно.",
+        "isCorrect": true
+      },
+      {
+        "text": "истинное, если Р истинно.",
+        "isCorrect": false
+      },
+      {
+        "text": "ложное, если Р ложно.",
+        "isCorrect": false
+      },
+      {
+        "text": "которое не зависит от истинности P.",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "question": "Эквиваленцией двух высказываний Р и Q называется высказывание",
+    "options": [
+      {
+        "text": "Истинное, оба высказывания имеют одинаковые значения",
+        "isCorrect": true
+      },
+      {
+        "text": "Истинное, когда Р- ложно, а Q- истинно",
+        "isCorrect": false
+      },
+      {
+        "text": "Ложное, когда оба высказывания ложны",
+        "isCorrect": false
+      },
+      {
+        "text": "Истинно, когда Р-истинно, а Q-ложно.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ложное, когда оба высказывания истинны",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "question": "Первый закон де Моргана:",
+    "options": [
+      {
+        "text": "┐(AВ) ┐А┐B",
+        "isCorrect": true
+      },
+      {
+        "text": "AA A",
+        "isCorrect": false
+      },
+      {
+        "text": "AA A",
+        "isCorrect": false
+      },
+      {
+        "text": "(AВ) АB",
+        "isCorrect": false
+      },
+      {
+        "text": "АВ┐АB",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "question": "Выберите знак для обозначения отрицания:",
+    "options": [
+      {
+        "text": "┐",
+        "isCorrect": true
+      },
+      {
+        "text": "~",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "question": "Формула находится в КНФ, если:",
+    "options": [
+      {
+        "text": "она является конъюнкцией элементарных дизъюнкций.",
+        "isCorrect": true
+      },
+      {
+        "text": "она является дизъюнкцией элементарных конъюнкций.",
+        "isCorrect": false
+      },
+      {
+        "text": "она является дизъюнкцией элементарных дизъюнкций.",
+        "isCorrect": false
+      },
+      {
+        "text": "она является конъюнкцией элементарных конъюнкций.",
+        "isCorrect": false
+      },
+      {
+        "text": "она является дизъюнкций тесных отрицаний.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "question": "Пересечением множеств А и В называется:",
+    "options": [
+      {
+        "text": "множество С=, состоящее из элементов, принадлежащих одновременно и А и В",
+        "isCorrect": true
+      },
+      {
+        "text": "множество С =, состоящее из элементов, принадлежащих хотя бы одному из множеств А или В",
+        "isCorrect": false
+      },
+      {
+        "text": "множество С=А\\В, элементы которого принадлежат множеству А и не принадлежат множеству В",
+        "isCorrect": false
+      },
+      {
+        "text": "множество С=В\\А, элементы которого принадлежат множеству В и не принадлежат множеству А",
+        "isCorrect": false
+      },
+      {
+        "text": "множество С=А\\ВВ\\А, элементы которого принадлежат только одному из множеств А или В",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "question": "Разностью множеств А и В называется множество С=А\\В:",
+    "options": [
+      {
+        "text": "элементы которого принадлежат множеству А и не принадлежат множеству В",
+        "isCorrect": true
+      },
+      {
+        "text": "состоящее из элементов, принадлежащих одновременно и А и В",
+        "isCorrect": false
+      },
+      {
+        "text": "состоящее из элементов, принадлежащих хотя бы одному из множеств А или В",
+        "isCorrect": false
+      },
+      {
+        "text": "элементы которого принадлежат множеству В и не принадлежат множеству А",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "question": "Дополнением множества А до всего множества U называется:",
+    "options": [
+      {
+        "text": "множество U\\А, если АU",
+        "isCorrect": true
+      },
+      {
+        "text": "множество UА",
+        "isCorrect": false
+      },
+      {
+        "text": "множество UА",
+        "isCorrect": false
+      },
+      {
+        "text": "множество А\\U",
+        "isCorrect": false
+      },
+      {
+        "text": "множество UА, если АU",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "question": "Множества X и Y называются эквивалентными, X~Y, если:",
+    "options": [
+      {
+        "text": "если между элементами множеств X и Y можно установить взаимно однозначное соответствие",
+        "isCorrect": true
+      },
+      {
+        "text": "X=Y",
+        "isCorrect": false
+      },
+      {
+        "text": "XY",
+        "isCorrect": false
+      },
+      {
+        "text": "XY и YX",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "question": "А={a,b,c,d,e,f}, B={a,c,e,g,k}. Чему равно объединение данных множеств?",
+    "options": [
+      {
+        "text": "{a,b,c,d,e,f,g,k}",
+        "isCorrect": true
+      },
+      {
+        "text": "{a,d,f}",
+        "isCorrect": false
+      },
+      {
+        "text": "{e,k}",
+        "isCorrect": false
+      },
+      {
+        "text": "{b,d,f}",
+        "isCorrect": false
+      },
+      {
+        "text": "{a,c,e}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "question": "А={x| 13}, B={y| }. Найти множество С, равное объединению множеств А и В:",
+    "options": [
+      {
+        "text": "C={x| }",
+        "isCorrect": true
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "question": "А={x| 13}, B={y| }. Найти множество С=А\\В:",
+    "options": [
+      {
+        "text": "C={x| }",
+        "isCorrect": true
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      },
+      {
+        "text": "C={x| }",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "question": "Бесконечное множество А называется счетным, если:",
+    "options": [
+      {
+        "text": "между А и N можно установить взаимно однозначное соответствие",
+        "isCorrect": true
+      },
+      {
+        "text": "А—конечное множество",
+        "isCorrect": false
+      },
+      {
+        "text": "А—бесконечное множество",
+        "isCorrect": false
+      },
+      {
+        "text": "между А и R можно установить взаимно однозначное соответствие",
+        "isCorrect": false
+      },
+      {
+        "text": "А является подмножеством множества N",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "question": "Бинарное отношение на Х называется симметричным, если:",
+    "options": [
+      {
+        "text": "из",
+        "isCorrect": true
+      },
+      {
+        "text": "из и",
+        "isCorrect": false
+      },
+      {
+        "text": "из и",
+        "isCorrect": false
+      },
+      {
+        "text": "из и",
+        "isCorrect": false
+      },
+      {
+        "text": "выполняется",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "question": "Бинарное отношение на Х называется транзитивным, если:",
+    "options": [
+      {
+        "text": "из и",
+        "isCorrect": true
+      },
+      {
+        "text": "из",
+        "isCorrect": false
+      },
+      {
+        "text": "из и",
+        "isCorrect": false
+      },
+      {
+        "text": ", что и",
+        "isCorrect": false
+      },
+      {
+        "text": "выполняется",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "question": "Бинарное отношение на Х называется отношением частичного порядка, если:",
+    "options": [
+      {
+        "text": "- рефлексивно, антисимметрично и транзитивно",
+        "isCorrect": true
+      },
+      {
+        "text": "- рефлексивно",
+        "isCorrect": false
+      },
+      {
+        "text": "- рефлексивно и симметрично",
+        "isCorrect": false
+      },
+      {
+        "text": "- рефлексивно, симметрично и транзитивно",
+        "isCorrect": false
+      },
+      {
+        "text": "- симметрично и транзитивно",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "question": "Конъюнкцией двух высказываний Р и Q называется высказывание:",
+    "options": [
+      {
+        "text": "истинное тогда и только тогда, кода оба высказывания истинны.",
+        "isCorrect": true
+      },
+      {
+        "text": "истинное тогда и только тогда, когда оба высказывания ложны.",
+        "isCorrect": false
+      },
+      {
+        "text": "ложное тогда и только тогда, когда оба высказывания истинны.",
+        "isCorrect": false
+      },
+      {
+        "text": "истинное тогда и только тогда, когда Р-истинно, а Q-ложно.",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "question": "Импликацией двух высказываний Р и Q называется высказывание:",
+    "options": [
+      {
+        "text": "ложное тогда и только тогда, когда Р-истинно, а Q-ложно.",
+        "isCorrect": true
+      },
+      {
+        "text": "истинное тогда и только тогда, когда оба высказывания ложны.",
+        "isCorrect": false
+      },
+      {
+        "text": "ложное тогда и только тогда, когда оба высказывания ложны.",
+        "isCorrect": false
+      },
+      {
+        "text": "ложное тогда и только тогда, когда оба высказывания истинны.",
+        "isCorrect": false
+      },
+      {
+        "text": "истинное тогда и только тогда, когда истинностные значения Р и Q совпадают.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "question": "Знак эквиваленции:",
+    "options": [
+      {
+        "text": "~",
+        "isCorrect": true
+      },
+      {
+        "text": "┐",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "question": "Второй закон де Моргана:",
+    "options": [
+      {
+        "text": "┐(AВ) ┐А┐B",
+        "isCorrect": true
+      },
+      {
+        "text": "AA A",
+        "isCorrect": false
+      },
+      {
+        "text": "AA A",
+        "isCorrect": false
+      },
+      {
+        "text": "(AВ) АB",
+        "isCorrect": false
+      },
+      {
+        "text": "┐(AВ) ┐А┐B",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "question": "Какая из следующих равносильностей верна:",
+    "options": [
+      {
+        "text": "AA A",
+        "isCorrect": true
+      },
+      {
+        "text": "А~В (┐AВ) (А┐B)",
+        "isCorrect": false
+      },
+      {
+        "text": "АВА┐B",
+        "isCorrect": false
+      },
+      {
+        "text": "АВ┐А┐B",
+        "isCorrect": false
+      },
+      {
+        "text": "А~В (AВ) (А┐B)",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "question": "Формула В называется двойственной формуле А, если:",
+    "options": [
+      {
+        "text": "В получена из А одновременной заменой всех символов , на двойственные.",
+        "isCorrect": true
+      },
+      {
+        "text": "В получена из А заменой всех символов на .",
+        "isCorrect": false
+      },
+      {
+        "text": "В получена из А заменой всех символов на .",
+        "isCorrect": false
+      },
+      {
+        "text": "В получена из А одновременной заменой всех символов на ~.",
+        "isCorrect": false
+      },
+      {
+        "text": "В получена из А заменой всех символов ~ на .",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "question": "Формула находится в ДНФ, если:",
+    "options": [
+      {
+        "text": "она является дизъюнкцией элементарных конъюнкций.",
+        "isCorrect": true
+      },
+      {
+        "text": "она является конъюнкцией элементарных дизъюнкций.",
+        "isCorrect": false
+      },
+      {
+        "text": "она является дизъюнкцией элементарных дизъюнкций.",
+        "isCorrect": false
+      },
+      {
+        "text": "она является конъюнкцией элементарных конъюнкций.",
+        "isCorrect": false
+      },
+      {
+        "text": "она является дизъюнкций тесных отрицаний.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "question": "Дополнением множества А до универсального множества U называется множество, состоящее их всех…",
+    "options": [
+      {
+        "text": "тех элементов универсального множества, которые не принадлежат множеству А",
+        "isCorrect": true
+      },
+      {
+        "text": "тех элементов, которые одновременно принадлежат как множеству А, так и множеству U",
+        "isCorrect": false
+      },
+      {
+        "text": "из всех элементов множеств U",
+        "isCorrect": false
+      },
+      {
+        "text": "тех элементов, которые не принадлежат ни А, ни U",
+        "isCorrect": false
+      },
+      {
+        "text": "которые принадлежат либо А, либо U",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "question": "Укажите множество, являющееся дополнением В={7,5,8,3,0} до U={0,1,2,3,4,5,6,7,8,9}",
+    "options": [
+      {
+        "text": "{1,2,4,6,9}",
+        "isCorrect": true
+      },
+      {
+        "text": "{5,6,7,8}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2,3,4,5,6}",
+        "isCorrect": false
+      },
+      {
+        "text": "{0,1}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2,3}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "question": "Укажите множество, являющееся пересечением множеств В={а,b,c} и A={b,c,d,f}",
+    "options": [
+      {
+        "text": "{b,c}",
+        "isCorrect": true
+      },
+      {
+        "text": "{a,b,c,d,f,e}",
+        "isCorrect": false
+      },
+      {
+        "text": "{a,b}",
+        "isCorrect": false
+      },
+      {
+        "text": "{c}",
+        "isCorrect": false
+      },
+      {
+        "text": "{c,b,d}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "question": "Укажите множество, являющееся объединением множеств В={а, b,c} и A={b,c,d,f}",
+    "options": [
+      {
+        "text": "{a,b,c,d,f}",
+        "isCorrect": true
+      },
+      {
+        "text": "{a,b}",
+        "isCorrect": false
+      },
+      {
+        "text": "{c,b,d}",
+        "isCorrect": false
+      },
+      {
+        "text": "{c}",
+        "isCorrect": false
+      },
+      {
+        "text": "{b,c}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "question": "Укажите множество, являющееся разностью множеств В={а, b,c,d} и A={c,t,f}",
+    "options": [
+      {
+        "text": "{a,b,d}",
+        "isCorrect": true
+      },
+      {
+        "text": "{a,b}",
+        "isCorrect": false
+      },
+      {
+        "text": "{b,c}",
+        "isCorrect": false
+      },
+      {
+        "text": "{c}",
+        "isCorrect": false
+      },
+      {
+        "text": "{c,t,d}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "question": "Укажите множество, являющееся пересечением множеств В={1,2,3} и A={3,4,5}",
+    "options": [
+      {
+        "text": "{3}",
+        "isCorrect": true
+      },
+      {
+        "text": "{1,2,3}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2,3,4,5}",
+        "isCorrect": false
+      },
+      {
+        "text": "{3,4,5}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "question": "Укажите множество, являющееся разностью множеств В={1,2,3} и A={3,4,5}",
+    "options": [
+      {
+        "text": "{1,2}",
+        "isCorrect": true
+      },
+      {
+        "text": "{1,2,3}",
+        "isCorrect": false
+      },
+      {
+        "text": "{2}",
+        "isCorrect": false
+      },
+      {
+        "text": "{3,4,5}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "question": "Укажите множество, являющееся разностью множеств A={3,4,5} и В={1,2,3}",
+    "options": [
+      {
+        "text": "{4,5}",
+        "isCorrect": true
+      },
+      {
+        "text": "{3,4,5}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2,3}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "question": "Укажите множество, являющееся симметрической разностью множеств A={1,2,3} и В={3,4,5}",
+    "options": [
+      {
+        "text": "{1,2,4,5}",
+        "isCorrect": true
+      },
+      {
+        "text": "{3,4,5}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2,3}",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "question": "Укажите множество, являющееся объединением множеств В={1,2} и A={3,4,5,6}",
+    "options": [
+      {
+        "text": "{1,2,3,4,5,6}",
+        "isCorrect": true
+      },
+      {
+        "text": "{1,2,5,6}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,6}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2,6}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "question": "Элементарной коньюнкцией называется конъюнкция переменных или их отрицаний, в которой каждая переменная встречается",
+    "options": [
+      {
+        "text": "не более одного раза",
+        "isCorrect": true
+      },
+      {
+        "text": "не менее двух раз",
+        "isCorrect": false
+      },
+      {
+        "text": "не более двух раз",
+        "isCorrect": false
+      },
+      {
+        "text": "более одного раза",
+        "isCorrect": false
+      },
+      {
+        "text": "не более трех раз",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "question": "Дизъюнктивной нормальной формой называется формула, имеющая вид",
+    "options": [
+      {
+        "text": "дизъюнкции элементарных конъюнкций",
+        "isCorrect": true
+      },
+      {
+        "text": "конъюнкции элементарных дизъюнкций",
+        "isCorrect": false
+      },
+      {
+        "text": "двойного отрицания конъюнкции",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      },
+      {
+        "text": "двойного отрицания дизъюнкции",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "question": "Количество ребер графа, инцидентных вершине, называется",
+    "options": [
+      {
+        "text": "степенью вершины",
+        "isCorrect": true
+      },
+      {
+        "text": "показателем вершины",
+        "isCorrect": false
+      },
+      {
+        "text": "дополнением вершины",
+        "isCorrect": false
+      },
+      {
+        "text": "степенью ребер",
+        "isCorrect": false
+      },
+      {
+        "text": "суммой ребер",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "question": "В степень вершины графа вклад, равный «2» дает ….",
+    "options": [
+      {
+        "text": "Петля, инцидентная данной вершине",
+        "isCorrect": true
+      },
+      {
+        "text": "Ребро, инцидентное данной вершине.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ребро, соединяющее две разные вершины",
+        "isCorrect": false
+      },
+      {
+        "text": "Любой путь, проходящий через данную вершину",
+        "isCorrect": false
+      },
+      {
+        "text": "Гамильтонов цикл, включающий данную вершину",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "question": "Центром графа называется",
+    "options": [
+      {
+        "text": "вершина графа, от которой максимальное из расстояний до других вершин являлось бы минимальным",
+        "isCorrect": true
+      },
+      {
+        "text": "вершина графа, не имеющая петель",
+        "isCorrect": false
+      },
+      {
+        "text": "вершина графа, имеющая петлю",
+        "isCorrect": false
+      },
+      {
+        "text": "вершина графа, от которой минимальное из расстояний до других вершин являлось бы максимальным",
+        "isCorrect": false
+      },
+      {
+        "text": "Вершина графа, от которой максимальное из расстояний до других вершин являлось бы максимальным",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "question": "Чему равно пересечение данных множеств А={a,b,c,d}, B={c,e,g}?",
+    "options": [
+      {
+        "text": "{c}",
+        "isCorrect": true
+      },
+      {
+        "text": "{a,d}",
+        "isCorrect": false
+      },
+      {
+        "text": "{a,b,c,d,e,}",
+        "isCorrect": false
+      },
+      {
+        "text": "{а,b,c}",
+        "isCorrect": false
+      },
+      {
+        "text": "{0}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "question": "Свойство Единицы (универсум):",
+    "options": [
+      {
+        "text": "A∪U=U, A∩U=A, если АU",
+        "isCorrect": true
+      },
+      {
+        "text": "множество U\\А, если АU",
+        "isCorrect": false
+      },
+      {
+        "text": "множество UА=U",
+        "isCorrect": false
+      },
+      {
+        "text": "множество UА=A",
+        "isCorrect": false
+      },
+      {
+        "text": "множество А\\U",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "question": "Путь, в котором совпадают его начало и конец, называется",
+    "options": [
+      {
+        "text": "цикл",
+        "isCorrect": true
+      },
+      {
+        "text": "замкнутый маршрут",
+        "isCorrect": false
+      },
+      {
+        "text": "простой путь",
+        "isCorrect": false
+      },
+      {
+        "text": "эйлеров путь",
+        "isCorrect": false
+      },
+      {
+        "text": "гамильтонов путь",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "question": "Путь в графе, проходящий через каждую вершину в точности один раз называется",
+    "options": [
+      {
+        "text": "гамильтонов",
+        "isCorrect": true
+      },
+      {
+        "text": "лагранжев",
+        "isCorrect": false
+      },
+      {
+        "text": "эйлеров",
+        "isCorrect": false
+      },
+      {
+        "text": "простой",
+        "isCorrect": false
+      },
+      {
+        "text": "связный",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "question": "Неупорядоченной парой вершин задаётся…",
+    "options": [
+      {
+        "text": "Ребро в неориентированном графе.",
+        "isCorrect": true
+      },
+      {
+        "text": "Направленное ребро.",
+        "isCorrect": false
+      },
+      {
+        "text": "Орграф.",
+        "isCorrect": false
+      },
+      {
+        "text": "Петля.",
+        "isCorrect": false
+      },
+      {
+        "text": "Гамильтонов путь.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "question": "Какая операция изображена на рисунке?",
+    "options": [
+      {
+        "text": "объединение множеств А и В",
+        "isCorrect": true
+      },
+      {
+        "text": "симметрическая разность множеств А и В",
+        "isCorrect": false
+      },
+      {
+        "text": "пересечение множеств А и В",
+        "isCorrect": false
+      },
+      {
+        "text": "дополнение множества А",
+        "isCorrect": false
+      },
+      {
+        "text": "разность множеств А и В",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "question": "Укажите верное утверждение:",
+    "options": [
+      {
+        "text": "Ребро графа называется ориентированным, если порядок расположения концов существенен",
+        "isCorrect": true
+      },
+      {
+        "text": "между вершинами и ребрами графа имеет место отношение полярности",
+        "isCorrect": false
+      },
+      {
+        "text": "всякое ребро инцидентно всякой вершине",
+        "isCorrect": false
+      },
+      {
+        "text": "ребро графа называется ориентированным, если порядок расположения концов несущественен",
+        "isCorrect": false
+      },
+      {
+        "text": "всякое ребро не смежно со своими концевыми вершинами",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "question": "Какие операции относятся к бинарным?",
+    "options": [
+      {
+        "text": "Все ответы верны",
+        "isCorrect": true
+      },
+      {
+        "text": "Конъюнкция",
+        "isCorrect": false
+      },
+      {
+        "text": "Дизъюнкция",
+        "isCorrect": false
+      },
+      {
+        "text": "Импликация",
+        "isCorrect": false
+      },
+      {
+        "text": "Эквиваленция",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "question": "Какая операция относится к унарной?",
+    "options": [
+      {
+        "text": "дополнение множества",
+        "isCorrect": true
+      },
+      {
+        "text": "симметрическая разность множеств",
+        "isCorrect": false
+      },
+      {
+        "text": "объединение множеств",
+        "isCorrect": false
+      },
+      {
+        "text": "пересечение множеств",
+        "isCorrect": false
+      },
+      {
+        "text": "разность множеств",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "question": "Какая операция не относится к бинарным?",
+    "options": [
+      {
+        "text": "отрицание",
+        "isCorrect": true
+      },
+      {
+        "text": "конъюнкция",
+        "isCorrect": false
+      },
+      {
+        "text": "импликация",
+        "isCorrect": false
+      },
+      {
+        "text": "эквиваленция",
+        "isCorrect": false
+      },
+      {
+        "text": "дизъюнкция",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "question": "Какой закон не используется для операций в булевой алгебре?",
+    "options": [
+      {
+        "text": "закон Пуассона",
+        "isCorrect": true
+      },
+      {
+        "text": "закон двойного отрицания",
+        "isCorrect": false
+      },
+      {
+        "text": "закон де Моргана",
+        "isCorrect": false
+      },
+      {
+        "text": "закон исключенного третьего",
+        "isCorrect": false
+      },
+      {
+        "text": "закон противоречия",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "question": "Какой из следующих вариантов правильно описывает закон противоречия?",
+    "options": [
+      {
+        "text": "x∙¬x=0",
+        "isCorrect": true
+      },
+      {
+        "text": "x∨¬x=0",
+        "isCorrect": false
+      },
+      {
+        "text": "x≈¬x=1",
+        "isCorrect": false
+      },
+      {
+        "text": "x∙¬x=1",
+        "isCorrect": false
+      },
+      {
+        "text": "x→¬x=1",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "question": "Какой закон используется для операций в булевой алгебре?",
+    "options": [
+      {
+        "text": "Закон де Моргана",
+        "isCorrect": true
+      },
+      {
+        "text": "Закон Пуассона",
+        "isCorrect": false
+      },
+      {
+        "text": "закон Гаусса",
+        "isCorrect": false
+      },
+      {
+        "text": "закон Крамера",
+        "isCorrect": false
+      },
+      {
+        "text": "закон Ньютона",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "question": "Какой закон используется для операций в булевой алгебре?",
+    "options": [
+      {
+        "text": "Закон идемпотентности",
+        "isCorrect": true
+      },
+      {
+        "text": "закон Пуассона",
+        "isCorrect": false
+      },
+      {
+        "text": "закон Гаусса",
+        "isCorrect": false
+      },
+      {
+        "text": "закон Ньютона",
+        "isCorrect": false
+      },
+      {
+        "text": "закон сохранения",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "question": "Закон ассоциативности имеет вид:",
+    "options": [
+      {
+        "text": "A V (B V C) = (A V B) V C; A & (B & C) = (A& B) & C",
+        "isCorrect": true
+      },
+      {
+        "text": "A & (BVC) = (A&B) V (A&C)",
+        "isCorrect": false
+      },
+      {
+        "text": "А V B = B V A, A & B = B & A;",
+        "isCorrect": false
+      },
+      {
+        "text": "A V A = A, A & A = A;",
+        "isCorrect": false
+      },
+      {
+        "text": "A V (B &C) = (A V B) & (A V C)",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "question": "Закон поглощения имеет вид:",
+    "options": [
+      {
+        "text": "A V (A & B) = A; A & (A V B) = A",
+        "isCorrect": true
+      },
+      {
+        "text": "A V A = A; A & A = A;",
+        "isCorrect": false
+      },
+      {
+        "text": "A V (B & C) = (A V B) & (A V C)",
+        "isCorrect": false
+      },
+      {
+        "text": "A V (B V C) = (A V B) V C, A & (B & C) = (A&B) & C ;",
+        "isCorrect": false
+      },
+      {
+        "text": "А V B = B V A, A & B = B & A;",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "question": "Закон идемпотентности имеет вид:",
+    "options": [
+      {
+        "text": "A V A = A, A & A = A;",
+        "isCorrect": true
+      },
+      {
+        "text": "A V (B & C) = (A V B) & (A V C)",
+        "isCorrect": false
+      },
+      {
+        "text": "А V B = B V A, A & B = B & A",
+        "isCorrect": false
+      },
+      {
+        "text": "A V (B V C) = (A V B) V C; A & (B & C) = (A&V B) & C",
+        "isCorrect": false
+      },
+      {
+        "text": "A V (A & B) = A; A & (A V B) = A",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "question": "Матрица инцидентности графа G – это:",
+    "options": [
+      {
+        "text": "Это матрица, значения элементов которой характеризуется инцидентностью соответствующих вершин графа (повертикали)и его рёбер (погоризонтали).",
+        "isCorrect": true
+      },
+      {
+        "text": "Матрица размера n×m, в которой строками столбцам соответствуют рёбра графа",
+        "isCorrect": false
+      },
+      {
+        "text": "матрица размера n×m, в которой строкам и столбцам соответствуют вершины графа",
+        "isCorrect": false
+      },
+      {
+        "text": "Матрица, в которой перечислены рёбра графа",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "question": "Для неориентированного графа элемент матрицы инцидентности принимает значение …, если соответствующие ему вершина и ребро инцидентны.",
+    "options": [
+      {
+        "text": "значение 1",
+        "isCorrect": true
+      },
+      {
+        "text": "значение -1",
+        "isCorrect": false
+      },
+      {
+        "text": "значение 2",
+        "isCorrect": false
+      },
+      {
+        "text": "значение -2",
+        "isCorrect": false
+      },
+      {
+        "text": "значение 0",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "question": "Для …….графа элемент матрицы инцидентности принимает значение -1, если инцидентная вершина является началом ребра, значение 1, если инцидентная вершина является концом ребра; в остальных случаях значению элемента присваивается 0.",
+    "options": [
+      {
+        "text": "ориентированного",
+        "isCorrect": true
+      },
+      {
+        "text": "плоского",
+        "isCorrect": false
+      },
+      {
+        "text": "неориентированного",
+        "isCorrect": false
+      },
+      {
+        "text": "изоморфного",
+        "isCorrect": false
+      },
+      {
+        "text": "планарного",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "question": "Для ориентированного графа элемент матрицы инцидентности принимает значение …, если инцидентная вершина является началом ребра",
+    "options": [
+      {
+        "text": "значение -1",
+        "isCorrect": true
+      },
+      {
+        "text": "значение 1",
+        "isCorrect": false
+      },
+      {
+        "text": "значение -2",
+        "isCorrect": false
+      },
+      {
+        "text": "значение 2",
+        "isCorrect": false
+      },
+      {
+        "text": "значение 0",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "question": "Для ориентированного графа элемент матрицы инцидентности принимает значение …, если инцидентная вершина является концом ребра",
+    "options": [
+      {
+        "text": "значение 1",
+        "isCorrect": true
+      },
+      {
+        "text": "значение -1",
+        "isCorrect": false
+      },
+      {
+        "text": "значение -2",
+        "isCorrect": false
+      },
+      {
+        "text": "значение 2",
+        "isCorrect": false
+      },
+      {
+        "text": "значение 0",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "question": "Для ориентированного графа элемент матрицы инцидентности принимает значение …, если ребро является петлей",
+    "options": [
+      {
+        "text": "значение 2",
+        "isCorrect": true
+      },
+      {
+        "text": "значение 1",
+        "isCorrect": false
+      },
+      {
+        "text": "значение -1",
+        "isCorrect": false
+      },
+      {
+        "text": "значение -2",
+        "isCorrect": false
+      },
+      {
+        "text": "значение 0",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "question": "Расстоянием между вершинами v1 и v2 графа называется",
+    "options": [
+      {
+        "text": "Количество рёбер в кратчайшем пути между v1 и v2",
+        "isCorrect": true
+      },
+      {
+        "text": "Общая степень вершин v1 и v2",
+        "isCorrect": false
+      },
+      {
+        "text": "Сумма длин всех путей между v1 и v2",
+        "isCorrect": false
+      },
+      {
+        "text": "Количество всех путей между v1 и v2",
+        "isCorrect": false
+      },
+      {
+        "text": "Максимальная длина пути между v1 и v2",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "question": "Каким символом обозначается эквиваленция?",
+    "options": [
+      {
+        "text": "⭤",
+        "isCorrect": true
+      },
+      {
+        "text": "→",
+        "isCorrect": false
+      },
+      {
+        "text": "&",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "question": "Распределить символы в соответствии с рядом значений: дизъюнкция, конъюнкция, импликация, эквиваленция.",
+    "options": [
+      {
+        "text": ", &, , ⭤",
+        "isCorrect": true
+      },
+      {
+        "text": "┐,→, , ≈,",
+        "isCorrect": false
+      },
+      {
+        "text": ", ~, &,",
+        "isCorrect": false
+      },
+      {
+        "text": "→, &, ~,",
+        "isCorrect": false
+      },
+      {
+        "text": ", , , ~",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "question": "Распределить символы в соответствии с рядом значений: импликация, эквиваленция, дизъюнкция, конъюнкция",
+    "options": [
+      {
+        "text": "→, ⭤, ,",
+        "isCorrect": true
+      },
+      {
+        "text": "*,→, , ≈,",
+        "isCorrect": false
+      },
+      {
+        "text": ", ~, &,",
+        "isCorrect": false
+      },
+      {
+        "text": "→, &, ~,",
+        "isCorrect": false
+      },
+      {
+        "text": ", , , ~",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "question": "Распределить символы в соответствии с рядом значений: конъюнкция, дизъюнкция, импликация, эквиваленция.",
+    "options": [
+      {
+        "text": "&, V, , ~",
+        "isCorrect": true
+      },
+      {
+        "text": "→, , ≈, ┐",
+        "isCorrect": false
+      },
+      {
+        "text": ", ~, &,",
+        "isCorrect": false
+      },
+      {
+        "text": ", ~, , &",
+        "isCorrect": false
+      },
+      {
+        "text": "$, , , ~",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "question": "Распределить символы в соответствии с рядом значений: эквиваленция, дизъюнкция, импликация, конъюнкция.",
+    "options": [
+      {
+        "text": "⭤, , →, &",
+        "isCorrect": true
+      },
+      {
+        "text": ", ~, &,",
+        "isCorrect": false
+      },
+      {
+        "text": "→, , ≈,",
+        "isCorrect": false
+      },
+      {
+        "text": ", ~, , &",
+        "isCorrect": false
+      },
+      {
+        "text": "$, , , ~",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "question": "Распределить символы в соответствии с рядом значений: импликация, дизъюнкция, эквиваленция, конъюнкция",
+    "options": [
+      {
+        "text": "→, , ⭤,&",
+        "isCorrect": true
+      },
+      {
+        "text": ", &, , ⭤",
+        "isCorrect": false
+      },
+      {
+        "text": ", ~, &,",
+        "isCorrect": false
+      },
+      {
+        "text": "→, &, ~,",
+        "isCorrect": false
+      },
+      {
+        "text": ", , , ~",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "question": "Распределить символы в соответствии с рядом значений: импликация, эквиваленция, конъюнкция, дизъюнкция",
+    "options": [
+      {
+        "text": "→, ⭤, &,",
+        "isCorrect": true
+      },
+      {
+        "text": ", &, , ⭤",
+        "isCorrect": false
+      },
+      {
+        "text": ", ~, &,",
+        "isCorrect": false
+      },
+      {
+        "text": "→, &, ~,",
+        "isCorrect": false
+      },
+      {
+        "text": ", , , ~",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "question": "Какая операция изображена на рисунке?",
+    "options": [
+      {
+        "text": "пересечение множеств А и В",
+        "isCorrect": true
+      },
+      {
+        "text": "объединение множеств А и В",
+        "isCorrect": false
+      },
+      {
+        "text": "разность множеств А и В",
+        "isCorrect": false
+      },
+      {
+        "text": "дополнение множества А",
+        "isCorrect": false
+      },
+      {
+        "text": "симметрическая разность множеств А и В",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "question": "Упорядоченной парой вершин задаётся:",
+    "options": [
+      {
+        "text": "ребро в ориентированном графе.",
+        "isCorrect": true
+      },
+      {
+        "text": "неорграф.",
+        "isCorrect": false
+      },
+      {
+        "text": "петля.",
+        "isCorrect": false
+      },
+      {
+        "text": "ребро в неориентированном графе.",
+        "isCorrect": false
+      },
+      {
+        "text": "цикл.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 150,
+    "question": "Если все вершины цепи различны, то цепь называется",
+    "options": [
+      {
+        "text": "простой цепью.",
+        "isCorrect": true
+      },
+      {
+        "text": "замкнутой цепью.",
+        "isCorrect": false
+      },
+      {
+        "text": "эйлеровой цепью.",
+        "isCorrect": false
+      },
+      {
+        "text": "гамильтоновой цепью.",
+        "isCorrect": false
+      },
+      {
+        "text": "ориентированной цепью.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 151,
+    "question": "Орграф с одним источником и одним стоком называется",
+    "options": [
+      {
+        "text": "сетью.",
+        "isCorrect": true
+      },
+      {
+        "text": "конечным автоматом.",
+        "isCorrect": false
+      },
+      {
+        "text": "циклическим графом.",
+        "isCorrect": false
+      },
+      {
+        "text": "деревом.",
+        "isCorrect": false
+      },
+      {
+        "text": "мультиграфом.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 152,
+    "question": "Какая операция изображена на рисунке?",
+    "options": [
+      {
+        "text": "разность множеств А и В",
+        "isCorrect": true
+      },
+      {
+        "text": "объединение множеств А и В",
+        "isCorrect": false
+      },
+      {
+        "text": "пересечение множеств А и В",
+        "isCorrect": false
+      },
+      {
+        "text": "дополнение множества А",
+        "isCorrect": false
+      },
+      {
+        "text": "разность множеств В и А",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 153,
+    "question": "Какие способы задания графов существуют?",
+    "options": [
+      {
+        "text": "Матрицей смежности, матрицей инцидентности, списком ребер",
+        "isCorrect": true
+      },
+      {
+        "text": "только списком вершин",
+        "isCorrect": false
+      },
+      {
+        "text": "только списком рёбер",
+        "isCorrect": false
+      },
+      {
+        "text": "только матрицей смежности",
+        "isCorrect": false
+      },
+      {
+        "text": "только матрицей инцидентности",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 154,
+    "question": "Найдите верно обозначенные грамматические связки:",
+    "options": [
+      {
+        "text": "«и» - &, «или» - , «если то» - →;",
+        "isCorrect": true
+      },
+      {
+        "text": "«и» - V, «или» - → ,«если то» - ;",
+        "isCorrect": false
+      },
+      {
+        "text": "«и» - V, «или» - &, «если то» - →;",
+        "isCorrect": false
+      },
+      {
+        "text": "«и» - &, «или» - → ,«если то» - ;",
+        "isCorrect": false
+      },
+      {
+        "text": "«и» - &, «или» - V , «если то» - ;",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 155,
+    "question": "Какие способы задания множеств существуют?",
+    "options": [
+      {
+        "text": "Перечислением (списком всех элементов), порождающей процедурой, описанием характеристических свойств, которыми должны обладать элементы.",
+        "isCorrect": true
+      },
+      {
+        "text": "матрицами смежности, инцидентности",
+        "isCorrect": false
+      },
+      {
+        "text": "матрица, перечисление",
+        "isCorrect": false
+      },
+      {
+        "text": "порождающая процедура, список, матрица",
+        "isCorrect": false
+      },
+      {
+        "text": "описание характеристических свойств, перечисление, матрица",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 156,
+    "question": "Диаграммы Эйлера-Венна есть?",
+    "options": [
+      {
+        "text": "графическое представление операций над множествами",
+        "isCorrect": true
+      },
+      {
+        "text": "графическое представление чисел.",
+        "isCorrect": false
+      },
+      {
+        "text": "схема для представления деревьев.",
+        "isCorrect": false
+      },
+      {
+        "text": "модель для направленных графов.",
+        "isCorrect": false
+      },
+      {
+        "text": "множество циклов в графе.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "question": "Граф, не содержащий ребер называется",
+    "options": [
+      {
+        "text": "пустой (нуль-граф)",
+        "isCorrect": true
+      },
+      {
+        "text": "полный граф.",
+        "isCorrect": false
+      },
+      {
+        "text": "ориентированный граф.",
+        "isCorrect": false
+      },
+      {
+        "text": "несвязный граф.",
+        "isCorrect": false
+      },
+      {
+        "text": "планарный граф.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 158,
+    "question": "Ребро у которого концы совпадают называют",
+    "options": [
+      {
+        "text": "петля",
+        "isCorrect": true
+      },
+      {
+        "text": "дуга",
+        "isCorrect": false
+      },
+      {
+        "text": "цепь",
+        "isCorrect": false
+      },
+      {
+        "text": "отрезок",
+        "isCorrect": false
+      },
+      {
+        "text": "ребро с кратным соединением",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 159,
+    "question": "Какая операция изображена на рисунке?",
+    "options": [
+      {
+        "text": "дополнение множества А до универсального множества",
+        "isCorrect": true
+      },
+      {
+        "text": "пересечение множеств А и В",
+        "isCorrect": false
+      },
+      {
+        "text": "объединение множеств А и В",
+        "isCorrect": false
+      },
+      {
+        "text": "разность множеств А и В",
+        "isCorrect": false
+      },
+      {
+        "text": "симметрическая разность множеств А и В",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 160,
+    "question": "Для графов без петель и кратных рёбер главная диагональ матрицы смежности состоит из",
+    "options": [
+      {
+        "text": "Нулей",
+        "isCorrect": true
+      },
+      {
+        "text": "единицы и нули чередуются",
+        "isCorrect": false
+      },
+      {
+        "text": "двоек",
+        "isCorrect": false
+      },
+      {
+        "text": "единицы с минусом",
+        "isCorrect": false
+      },
+      {
+        "text": "единицы",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 161,
+    "question": "Деревом называют:",
+    "options": [
+      {
+        "text": "связный, ациклический граф.",
+        "isCorrect": true
+      },
+      {
+        "text": "связный ориентированный граф.",
+        "isCorrect": false
+      },
+      {
+        "text": "связной орграф, содержащий циклы",
+        "isCorrect": false
+      },
+      {
+        "text": "граф, где каждая вершина соединена хотя бы с одной другой вершиной.",
+        "isCorrect": false
+      },
+      {
+        "text": "граф, в котором каждая вершина соединена с другой хотя бы двумя рёбрами.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 162,
+    "question": "Несвязный н-граф без циклов называют:",
+    "options": [
+      {
+        "text": "лесом",
+        "isCorrect": true
+      },
+      {
+        "text": "мультиграфом",
+        "isCorrect": false
+      },
+      {
+        "text": "орграфом",
+        "isCorrect": false
+      },
+      {
+        "text": "планарным графом",
+        "isCorrect": false
+      },
+      {
+        "text": "деревом",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 163,
+    "question": "Компонентами связности любого леса являются:",
+    "options": [
+      {
+        "text": "деревья",
+        "isCorrect": true
+      },
+      {
+        "text": "вершины",
+        "isCorrect": false
+      },
+      {
+        "text": "отрезки",
+        "isCorrect": false
+      },
+      {
+        "text": "ребра",
+        "isCorrect": false
+      },
+      {
+        "text": "дуги",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 164,
+    "question": "Степенью или валентностью вершины v неорграфа называется:",
+    "options": [
+      {
+        "text": "число ребер, инцидентных вершине v (при этом петля считается дважды)",
+        "isCorrect": true
+      },
+      {
+        "text": "число вершин",
+        "isCorrect": false
+      },
+      {
+        "text": "сумма степеней соседних вершин.",
+        "isCorrect": false
+      },
+      {
+        "text": "Количество рёбер в графе, соединяющих вершину v с другими вершинами.",
+        "isCorrect": false
+      },
+      {
+        "text": "Количество входящих рёбер в вершину v.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "question": "Сумма степеней всех вершин н-графа является четным числом и равна:",
+    "options": [
+      {
+        "text": "удвоенному количеству ребер",
+        "isCorrect": true
+      },
+      {
+        "text": "удвоенному количеству вершин",
+        "isCorrect": false
+      },
+      {
+        "text": "нулю",
+        "isCorrect": false
+      },
+      {
+        "text": "количеству ребер",
+        "isCorrect": false
+      },
+      {
+        "text": "Половине количества рёбер.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "question": "Ориентированный граф часто называют:",
+    "options": [
+      {
+        "text": "Орграфом",
+        "isCorrect": true
+      },
+      {
+        "text": "Неорграфом",
+        "isCorrect": false
+      },
+      {
+        "text": "Планарным графом",
+        "isCorrect": false
+      },
+      {
+        "text": "Лесом",
+        "isCorrect": false
+      },
+      {
+        "text": "Деревом",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "question": "Неориентированный граф часто называют:",
+    "options": [
+      {
+        "text": "Неорграфом",
+        "isCorrect": true
+      },
+      {
+        "text": "Орграфом",
+        "isCorrect": false
+      },
+      {
+        "text": "Планарным графом",
+        "isCorrect": false
+      },
+      {
+        "text": "Лесом",
+        "isCorrect": false
+      },
+      {
+        "text": "Деревом",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 168,
+    "question": "Граф, в котором имеется простой цикл, содержащий все вершины этого графа называется:",
+    "options": [
+      {
+        "text": "гамильтоновым",
+        "isCorrect": true
+      },
+      {
+        "text": "эйлеровым",
+        "isCorrect": false
+      },
+      {
+        "text": "булевым",
+        "isCorrect": false
+      },
+      {
+        "text": "орграфом",
+        "isCorrect": false
+      },
+      {
+        "text": "неорграфом",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 169,
+    "question": "Укажите верное утверждение:",
+    "options": [
+      {
+        "text": "Между вершинами и ребрами графа имеет место отношение инцидентности",
+        "isCorrect": true
+      },
+      {
+        "text": "Орграф - это матрица",
+        "isCorrect": false
+      },
+      {
+        "text": "всякое ребро инцидентно всякой вершине",
+        "isCorrect": false
+      },
+      {
+        "text": "всякое ребро смежно всякой вершине",
+        "isCorrect": false
+      },
+      {
+        "text": "всякий граф является циклическим",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 170,
+    "question": "Конечный связный неориентированный граф, состоящий по крайней мере из двух вершин и не содержащий циклов называется:",
+    "options": [
+      {
+        "text": "Дерево.",
+        "isCorrect": true
+      },
+      {
+        "text": "Лес.",
+        "isCorrect": false
+      },
+      {
+        "text": "Мультиграф.",
+        "isCorrect": false
+      },
+      {
+        "text": "Планарный граф.",
+        "isCorrect": false
+      },
+      {
+        "text": "Полный граф.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 171,
+    "question": "Если хотя бы одну пару вершин графа соединяют несколько дуг, то дуги называют:",
+    "options": [
+      {
+        "text": "кратными",
+        "isCorrect": true
+      },
+      {
+        "text": "симметрическими",
+        "isCorrect": false
+      },
+      {
+        "text": "коллинеарными",
+        "isCorrect": false
+      },
+      {
+        "text": "изоморфными.",
+        "isCorrect": false
+      },
+      {
+        "text": "ориентированными.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 172,
+    "question": "Граф, не имеющий рёбер, называется:",
+    "options": [
+      {
+        "text": "Нуль-графом",
+        "isCorrect": true
+      },
+      {
+        "text": "Мультиграфом",
+        "isCorrect": false
+      },
+      {
+        "text": "Полным графом",
+        "isCorrect": false
+      },
+      {
+        "text": "Планарный граф.",
+        "isCorrect": false
+      },
+      {
+        "text": "Лес",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 173,
+    "question": "Число, равное m+c-n, где m-число ребер, c-число связных компонент графа, n—число вершин называется:",
+    "options": [
+      {
+        "text": "Цикломатическое число",
+        "isCorrect": true
+      },
+      {
+        "text": "Ранг графа.",
+        "isCorrect": false
+      },
+      {
+        "text": "Число связности графа.",
+        "isCorrect": false
+      },
+      {
+        "text": "Индекс графа.",
+        "isCorrect": false
+      },
+      {
+        "text": "Хроматическое число",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 174,
+    "question": "Ветвями дерева называются ... графа, входящие в дерево:",
+    "options": [
+      {
+        "text": "Рёбра.",
+        "isCorrect": true
+      },
+      {
+        "text": "Вершины.",
+        "isCorrect": false
+      },
+      {
+        "text": "Петли.",
+        "isCorrect": false
+      },
+      {
+        "text": "Дуги.",
+        "isCorrect": false
+      },
+      {
+        "text": "Компоненты связности.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 175,
+    "question": "Граф, состоящий из изолированных вершин, называется:",
+    "options": [
+      {
+        "text": "нуль-граф",
+        "isCorrect": true
+      },
+      {
+        "text": "полный граф",
+        "isCorrect": false
+      },
+      {
+        "text": "лес",
+        "isCorrect": false
+      },
+      {
+        "text": "мультиграф",
+        "isCorrect": false
+      },
+      {
+        "text": "циклический граф",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 176,
+    "question": "Если в цепи не повторяется ни одна из вершин, то цепь называется…",
+    "options": [
+      {
+        "text": "простой",
+        "isCorrect": true
+      },
+      {
+        "text": "элементарной",
+        "isCorrect": false
+      },
+      {
+        "text": "составной",
+        "isCorrect": false
+      },
+      {
+        "text": "конечной",
+        "isCorrect": false
+      },
+      {
+        "text": "бесконечной",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 177,
+    "question": "Выберите верное утверждение:",
+    "options": [
+      {
+        "text": "петля - это ребро, у которого начальная и конечная вершины совпадают.",
+        "isCorrect": true
+      },
+      {
+        "text": "петля в графе- это изолированная вершина.",
+        "isCorrect": false
+      },
+      {
+        "text": "если все рёбра в цепи различны, то цепь составная",
+        "isCorrect": false
+      },
+      {
+        "text": "если ни одна из вершин не повторяется, то цепь составная",
+        "isCorrect": false
+      },
+      {
+        "text": "любое неориентированное ребро графа называют дугой",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 178,
+    "question": "Выберите верное утверждение:",
+    "options": [
+      {
+        "text": "Вершина называется изолированной, если её степень равна нулю.",
+        "isCorrect": true
+      },
+      {
+        "text": "петля - это ребро, у которого начальная и конечная вершины совпадают.",
+        "isCorrect": false
+      },
+      {
+        "text": "петля в графе- это изолированная вершина.",
+        "isCorrect": false
+      },
+      {
+        "text": "если все рёбра в цепи различны, то цепь составная",
+        "isCorrect": false
+      },
+      {
+        "text": "если ни одна из вершин не повторяется, то цепь составная",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 179,
+    "question": "Вершина графа, степень которой равна 0, называется:",
+    "options": [
+      {
+        "text": "Изолированной",
+        "isCorrect": true
+      },
+      {
+        "text": "висячей",
+        "isCorrect": false
+      },
+      {
+        "text": "удалённой",
+        "isCorrect": false
+      },
+      {
+        "text": "смежной",
+        "isCorrect": false
+      },
+      {
+        "text": "листом",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "question": "Длина наименьшего цикла, содержащегося в данном графе называется",
+    "options": [
+      {
+        "text": "обхватом графа",
+        "isCorrect": true
+      },
+      {
+        "text": "длиной графа",
+        "isCorrect": false
+      },
+      {
+        "text": "лесом",
+        "isCorrect": false
+      },
+      {
+        "text": "рангом графа",
+        "isCorrect": false
+      },
+      {
+        "text": "деревом",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 181,
+    "question": "Вершина графа, степень которой равна единице, называется:",
+    "options": [
+      {
+        "text": "висячей",
+        "isCorrect": true
+      },
+      {
+        "text": "изолированной",
+        "isCorrect": false
+      },
+      {
+        "text": "нулевой",
+        "isCorrect": false
+      },
+      {
+        "text": "удалённой",
+        "isCorrect": false
+      },
+      {
+        "text": "тупиковой",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 182,
+    "question": "Укажите неприменимую операцию для графов:",
+    "options": [
+      {
+        "text": "деление",
+        "isCorrect": true
+      },
+      {
+        "text": "произведение",
+        "isCorrect": false
+      },
+      {
+        "text": "дополнение",
+        "isCorrect": false
+      },
+      {
+        "text": "сумма",
+        "isCorrect": false
+      },
+      {
+        "text": "пересечение",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 183,
+    "question": "Вершина графа, эксцентриситет которой равен радиусу графа, называется:",
+    "options": [
+      {
+        "text": "центральной",
+        "isCorrect": true
+      },
+      {
+        "text": "концевой",
+        "isCorrect": false
+      },
+      {
+        "text": "изолированной",
+        "isCorrect": false
+      },
+      {
+        "text": "удалённой",
+        "isCorrect": false
+      },
+      {
+        "text": "нулевой",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 184,
+    "question": "Граф является Эйлеровым тогда и только тогда, когда он связен и степени всех его вершин",
+    "options": [
+      {
+        "text": "Четны",
+        "isCorrect": true
+      },
+      {
+        "text": "кратны 3",
+        "isCorrect": false
+      },
+      {
+        "text": "простое число",
+        "isCorrect": false
+      },
+      {
+        "text": "кратны 5",
+        "isCorrect": false
+      },
+      {
+        "text": "нечетны",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 185,
+    "question": "Длина пути определяется…",
+    "options": [
+      {
+        "text": "Количеством рёбер в пути.",
+        "isCorrect": true
+      },
+      {
+        "text": "Количеством вершин в пути.",
+        "isCorrect": false
+      },
+      {
+        "text": "Суммой длин всех рёбер в пути.",
+        "isCorrect": false
+      },
+      {
+        "text": "Расстоянием между начальной и конечной вершинами.",
+        "isCorrect": false
+      },
+      {
+        "text": "Количеством компонент связности в графе.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 186,
+    "question": "Конечная цепь, начинающаяся в некоторой вершине и заканчивающаяся в той же вершине, называется",
+    "options": [
+      {
+        "text": "Циклом.",
+        "isCorrect": true
+      },
+      {
+        "text": "Путём.",
+        "isCorrect": false
+      },
+      {
+        "text": "Контуром.",
+        "isCorrect": false
+      },
+      {
+        "text": "Деревом.",
+        "isCorrect": false
+      },
+      {
+        "text": "Лесом.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 187,
+    "question": "Контур графа-это:",
+    "options": [
+      {
+        "text": "путь, начальная и конечная вершины которого совпадают.",
+        "isCorrect": true
+      },
+      {
+        "text": "количество вершин",
+        "isCorrect": false
+      },
+      {
+        "text": "путь, у которого начальная вершина не совпадает с конечной.",
+        "isCorrect": false
+      },
+      {
+        "text": "количество дуг",
+        "isCorrect": false
+      },
+      {
+        "text": "Нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 188,
+    "question": "Путем в графе называется такая последовательность дуг, что:",
+    "options": [
+      {
+        "text": "конец одной дуги является началом другой дуги",
+        "isCorrect": true
+      },
+      {
+        "text": "никакая вершина не встречается дважды",
+        "isCorrect": false
+      },
+      {
+        "text": "она начинается и заканчивается в одной вершине",
+        "isCorrect": false
+      },
+      {
+        "text": "конец предыдущей дуги не совпадает с началом следующей",
+        "isCorrect": false
+      },
+      {
+        "text": "никакая дуга не встречается дважды",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 189,
+    "question": "Матрица смежности графа G с конечным числом вершин n— это квадратная матрица A порядка n, в которой значение элемента a ij равно числу ....... из i-й вершины графа в j-ю вершину.",
+    "options": [
+      {
+        "text": "ребер",
+        "isCorrect": true
+      },
+      {
+        "text": "вершин",
+        "isCorrect": false
+      },
+      {
+        "text": "петель",
+        "isCorrect": false
+      },
+      {
+        "text": "циклов",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 190,
+    "question": "Укажите правильное утверждение:",
+    "options": [
+      {
+        "text": "Матрица смежности неорграфа симметрична относительно главной диагонали",
+        "isCorrect": true
+      },
+      {
+        "text": "матрица смежности неорграфа асимметрична относительно главной диагонали",
+        "isCorrect": false
+      },
+      {
+        "text": "матрица смежности орграфа симметрична относительно побочной диагонали",
+        "isCorrect": false
+      },
+      {
+        "text": "матрица смежности орграфа не симметрична относительно главной диагонали",
+        "isCorrect": false
+      },
+      {
+        "text": "Матрица смежности неорграфа симметрична относительно побочной диагонали",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 191,
+    "question": "Эксцентриситет вершины есть число равное расстоянию от данной вершины до:",
+    "options": [
+      {
+        "text": "наиболее удаленной от нее вершины",
+        "isCorrect": true
+      },
+      {
+        "text": "наименее удаленной вершины",
+        "isCorrect": false
+      },
+      {
+        "text": "ближайшей вершины",
+        "isCorrect": false
+      },
+      {
+        "text": "изолированной вершины",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 192,
+    "question": "Максимальный среди всех эксцентриситетов вершин называется:",
+    "options": [
+      {
+        "text": "диаметром графа",
+        "isCorrect": true
+      },
+      {
+        "text": "расстоянием между вершинами",
+        "isCorrect": false
+      },
+      {
+        "text": "валентностью графа",
+        "isCorrect": false
+      },
+      {
+        "text": "радиусом графа",
+        "isCorrect": false
+      },
+      {
+        "text": "центром графа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 193,
+    "question": "Минимальный среди всех эксцентриситетов вершин называется:",
+    "options": [
+      {
+        "text": "радиусом графа",
+        "isCorrect": true
+      },
+      {
+        "text": "диаметром графа",
+        "isCorrect": false
+      },
+      {
+        "text": "расстоянием между вершинами",
+        "isCorrect": false
+      },
+      {
+        "text": "валентностью графа",
+        "isCorrect": false
+      },
+      {
+        "text": "центром графа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 194,
+    "question": "Длина кратчайшего маршрута между двумя несовпадающими вершинами графа называется:",
+    "options": [
+      {
+        "text": "расстоянием между вершинами",
+        "isCorrect": true
+      },
+      {
+        "text": "радиусом графа",
+        "isCorrect": false
+      },
+      {
+        "text": "диаметром графа",
+        "isCorrect": false
+      },
+      {
+        "text": "валентностью графа",
+        "isCorrect": false
+      },
+      {
+        "text": "эксцентриситетом графа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 195,
+    "question": "Математическая логика - это:",
+    "options": [
+      {
+        "text": "Формальная система, носителями которой являются символы и последовательности формального языка, а множество операций используются для формирования и выводов новых суждений формального языка.",
+        "isCorrect": true
+      },
+      {
+        "text": "модель формальной системы, предметом которой является предложение с учетом внутренней структуры и состава.",
+        "isCorrect": false
+      },
+      {
+        "text": "формальная система предметом, которой являются отношения в виде множества однородных предложений.",
+        "isCorrect": false
+      },
+      {
+        "text": "модель формальной системы, предметом которой является повествовательные предложения, взятые без учета их внутренней структуры.",
+        "isCorrect": false
+      },
+      {
+        "text": "нет верного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 196,
+    "question": "Найдите верные обозначения операций:",
+    "options": [
+      {
+        "text": "операция пересечения А∩В",
+        "isCorrect": true
+      },
+      {
+        "text": "операция разности U→ A",
+        "isCorrect": false
+      },
+      {
+        "text": "операция объединения A⊂B",
+        "isCorrect": false
+      },
+      {
+        "text": "операция дополнения A≈B",
+        "isCorrect": false
+      },
+      {
+        "text": "операция симметрическая разность A⭤ B",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 197,
+    "question": "Дизъюнкция: сложное высказывание ложно, если:",
+    "options": [
+      {
+        "text": "Оба высказывания ложны",
+        "isCorrect": true
+      },
+      {
+        "text": "первое высказывание ложно, второе – истинно",
+        "isCorrect": false
+      },
+      {
+        "text": "первое высказывание истинно, второе - ложно",
+        "isCorrect": false
+      },
+      {
+        "text": "оба высказывания истинны",
+        "isCorrect": false
+      },
+      {
+        "text": "нет верного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 198,
+    "question": "Конъюнкция: сложное высказывание истинно, если:",
+    "options": [
+      {
+        "text": "Оба высказывания истинны",
+        "isCorrect": true
+      },
+      {
+        "text": "оба высказывания ложны",
+        "isCorrect": false
+      },
+      {
+        "text": "первое высказывание истинно, второе - ложно",
+        "isCorrect": false
+      },
+      {
+        "text": "первое высказывание ложно, второе – истинно",
+        "isCorrect": false
+      },
+      {
+        "text": "нет верного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 199,
+    "question": "Импликация: сложное высказывание ложно, если:",
+    "options": [
+      {
+        "text": "Первое высказывание истинно, второе - ложно",
+        "isCorrect": true
+      },
+      {
+        "text": "первое высказывание ложно, второе – истинно",
+        "isCorrect": false
+      },
+      {
+        "text": "оба высказывания ложны",
+        "isCorrect": false
+      },
+      {
+        "text": "оба высказывания истинны",
+        "isCorrect": false
+      },
+      {
+        "text": "Нет верного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 200,
+    "question": "Коммутативный закон в булевой алгебре состоит в следующем:",
+    "options": [
+      {
+        "text": "А V B = B V A, A & B = B & A;",
+        "isCorrect": true
+      },
+      {
+        "text": "A V (B * C) = (A V B)&(A V C);",
+        "isCorrect": false
+      },
+      {
+        "text": "A* (B & C) = (A& B) & C;",
+        "isCorrect": false
+      },
+      {
+        "text": "A V A = A, A & A = A;",
+        "isCorrect": false
+      },
+      {
+        "text": "A V (A & B) = A, A & (A V B) = A;",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 201,
+    "question": "Закон ассоциативности:",
+    "options": [
+      {
+        "text": "A & (B & C) = (A&B) & C;",
+        "isCorrect": true
+      },
+      {
+        "text": "A V (A & B) = A, A & (A V B) = A;",
+        "isCorrect": false
+      },
+      {
+        "text": "A V (B & C) = (A * B)&(A V C),",
+        "isCorrect": false
+      },
+      {
+        "text": "А V B = B * A, A & B = B & A;",
+        "isCorrect": false
+      },
+      {
+        "text": "A V A = A, A & A = A;",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 202,
+    "question": "Закон дистрибутивности:",
+    "options": [
+      {
+        "text": "A V (B & C) = (A V B)&(A V C), A & (B V C) = (A & B)V(A & C);",
+        "isCorrect": true
+      },
+      {
+        "text": "A V A = A, A & A = A;",
+        "isCorrect": false
+      },
+      {
+        "text": "A V (A & B) = A, A & (A V B) = A;",
+        "isCorrect": false
+      },
+      {
+        "text": "A (B & C) = (A& B) & C;",
+        "isCorrect": false
+      },
+      {
+        "text": "А V B = B V A, A & B = B & A;",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 203,
+    "question": "Закон идемпотентности:",
+    "options": [
+      {
+        "text": "A V A = A, A & A = A;",
+        "isCorrect": true
+      },
+      {
+        "text": "А V B = B V A, A & B = B & A;",
+        "isCorrect": false
+      },
+      {
+        "text": "A V (B & C) = (A * B)&(A V*C);",
+        "isCorrect": false
+      },
+      {
+        "text": "A V (A & B) = A, A & (A V B) = A;",
+        "isCorrect": false
+      },
+      {
+        "text": "A V (B V C) = (A V B) V C;",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "question": "Закон поглощения:",
+    "options": [
+      {
+        "text": "A V (A & B) = A, A & (A V B) = A;",
+        "isCorrect": true
+      },
+      {
+        "text": "A V (B * C) = (A V B) V C ;",
+        "isCorrect": false
+      },
+      {
+        "text": "A * A = A, A & A = A;",
+        "isCorrect": false
+      },
+      {
+        "text": "А V B = B V A, A & B = B & A;",
+        "isCorrect": false
+      },
+      {
+        "text": "A V (B & C) = (A V B)&(A V C);",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "question": "Логическая операция, результатом которой будет истина только тогда, когда исходные высказывания ложны:",
+    "options": [
+      {
+        "text": "Импликация",
+        "isCorrect": true
+      },
+      {
+        "text": "Конъюнкция",
+        "isCorrect": false
+      },
+      {
+        "text": "Дизъюнкция",
+        "isCorrect": false
+      },
+      {
+        "text": "Сложение по модулю 2",
+        "isCorrect": false
+      },
+      {
+        "text": "Нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "question": "Закон склеивания:",
+    "options": [
+      {
+        "text": "(А&B) V (A& ˉΙB) = A, (АVB) &( AV ˉΙB) = A",
+        "isCorrect": true
+      },
+      {
+        "text": "A V A = A, A & A = A;",
+        "isCorrect": false
+      },
+      {
+        "text": "A V (A & B) = A, A & (A V B) = A;",
+        "isCorrect": false
+      },
+      {
+        "text": "A & B = A V B, ˉΙA V B= A V B",
+        "isCorrect": false
+      },
+      {
+        "text": "А V B = B V A, A & B = B & A;",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "question": "Как называются нормальные формы в алгебре высказываний?",
+    "options": [
+      {
+        "text": "дизъюнктивная и конъюнктивная",
+        "isCorrect": true
+      },
+      {
+        "text": "унарные и бинарные",
+        "isCorrect": false
+      },
+      {
+        "text": "конъюктивная и тернарная",
+        "isCorrect": false
+      },
+      {
+        "text": "дизъюнктивная и унарная",
+        "isCorrect": false
+      },
+      {
+        "text": "бинарные и тернарные",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 208,
+    "question": "Множество – это …",
+    "options": [
+      {
+        "text": "совокупность элементов, обладающих некоторым признаком, свойством",
+        "isCorrect": true
+      },
+      {
+        "text": "совокупность чисел",
+        "isCorrect": false
+      },
+      {
+        "text": "набор каких-либо элементов",
+        "isCorrect": false
+      },
+      {
+        "text": "перечень одинаковых элементов",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 209,
+    "question": "Если множество A является подмножеством множества B, это означает:",
+    "options": [
+      {
+        "text": "Все элементы A находятся в B",
+        "isCorrect": true
+      },
+      {
+        "text": "Все элементы B находятся в A",
+        "isCorrect": false
+      },
+      {
+        "text": "в A и B нет общих элементов",
+        "isCorrect": false
+      },
+      {
+        "text": "Множество B пусто",
+        "isCorrect": false
+      },
+      {
+        "text": "в A есть элементы, которых нет в B",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 210,
+    "question": "Какое множество называется конечным?",
+    "options": [
+      {
+        "text": "Множество, содержащее определенное количество элементов",
+        "isCorrect": true
+      },
+      {
+        "text": "Множество, содержащее бесконечное число элементов",
+        "isCorrect": false
+      },
+      {
+        "text": "Множество, содержащее хотя бы один элемент",
+        "isCorrect": false
+      },
+      {
+        "text": "Множество, не имеющее предела",
+        "isCorrect": false
+      },
+      {
+        "text": "Любое подмножество натуральных чисел",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 211,
+    "question": "Результатом пересечения множеств A и B является:",
+    "options": [
+      {
+        "text": "Все элементы, которые присутствуют в A и B",
+        "isCorrect": true
+      },
+      {
+        "text": "Все элементы, которые присутствуют только в A",
+        "isCorrect": false
+      },
+      {
+        "text": "Все элементы, которые присутствуют только в B",
+        "isCorrect": false
+      },
+      {
+        "text": "Все элементы, которые отсутствуют в A и B",
+        "isCorrect": false
+      },
+      {
+        "text": "Пустое множество",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 212,
+    "question": "Что обозначает символ ∅?",
+    "options": [
+      {
+        "text": "Пустое множество",
+        "isCorrect": true
+      },
+      {
+        "text": "Универсальное множество",
+        "isCorrect": false
+      },
+      {
+        "text": "Множество натуральных чисел",
+        "isCorrect": false
+      },
+      {
+        "text": "Множество всех возможных объектов",
+        "isCorrect": false
+      },
+      {
+        "text": "Множество, содержащее один элемент",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 213,
+    "question": "Что такое бинарное отношение?",
+    "options": [
+      {
+        "text": "Отношение между двумя множествами",
+        "isCorrect": true
+      },
+      {
+        "text": "Отношение между двумя числами",
+        "isCorrect": false
+      },
+      {
+        "text": "Операция над двумя числами",
+        "isCorrect": false
+      },
+      {
+        "text": "Сравнение элементов одного множества",
+        "isCorrect": false
+      },
+      {
+        "text": "все ответы верны",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 214,
+    "question": "Отношение R на множестве A называется рефлексивным, если:",
+    "options": [
+      {
+        "text": "aRa для всех a∈A",
+        "isCorrect": true
+      },
+      {
+        "text": "aRb для всех a,b∈A",
+        "isCorrect": false
+      },
+      {
+        "text": "a≠b для всех a,b∈A",
+        "isCorrect": false
+      },
+      {
+        "text": "aRb для всех b∈A, но не для всех a∈A",
+        "isCorrect": false
+      },
+      {
+        "text": "aRb всегда истинно",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 215,
+    "question": "Отношение называется антисимметричным, если:",
+    "options": [
+      {
+        "text": "aRb и bRa истинны, только если a=b",
+        "isCorrect": true
+      },
+      {
+        "text": "aRb и bRa всегда истинны",
+        "isCorrect": false
+      },
+      {
+        "text": "aRb и bRa истинны для любых a и b",
+        "isCorrect": false
+      },
+      {
+        "text": "a≠b и aRb всегда истинно",
+        "isCorrect": false
+      },
+      {
+        "text": "a=b всегда ложно",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 216,
+    "question": "Какие три свойства характеризуют отношение эквивалентности?",
+    "options": [
+      {
+        "text": "Рефлексивность, симметричность, транзитивность",
+        "isCorrect": true
+      },
+      {
+        "text": "Рефлексивность, антисимметричность, транзитивность",
+        "isCorrect": false
+      },
+      {
+        "text": "Симметричность, транзитивность, антисимметричность",
+        "isCorrect": false
+      },
+      {
+        "text": "Ассоциативность, транзитивность, симметричность",
+        "isCorrect": false
+      },
+      {
+        "text": "Рефлексивность, ассоциативность, транзитивность",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 217,
+    "question": "Выражение A⇔B истинно, когда:",
+    "options": [
+      {
+        "text": "A и B оба истинны или оба ложны",
+        "isCorrect": true
+      },
+      {
+        "text": "A истинно, а B ложно",
+        "isCorrect": false
+      },
+      {
+        "text": "A ложно, а B истинно",
+        "isCorrect": false
+      },
+      {
+        "text": "A и B всегда истинны",
+        "isCorrect": false
+      },
+      {
+        "text": "A и B всегда ложны",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 218,
+    "question": "Какая логическая операция является обратной к дизъюнкции?",
+    "options": [
+      {
+        "text": "Стрелка Пирса",
+        "isCorrect": true
+      },
+      {
+        "text": "Импликация",
+        "isCorrect": false
+      },
+      {
+        "text": "Конъюнкция",
+        "isCorrect": false
+      },
+      {
+        "text": "Штрих Шеффера",
+        "isCorrect": false
+      },
+      {
+        "text": "Эквиваленция",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 219,
+    "question": "Какой закон логики выражает эквивалентность A∨(B∧C)=(A∨B)∧(A∨C)?",
+    "options": [
+      {
+        "text": "Дистрибутивный закон",
+        "isCorrect": true
+      },
+      {
+        "text": "Закон исключённого третьего",
+        "isCorrect": false
+      },
+      {
+        "text": "Закон де Моргана",
+        "isCorrect": false
+      },
+      {
+        "text": "Закон двойного отрицания",
+        "isCorrect": false
+      },
+      {
+        "text": "Закон тождества",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 220,
+    "question": "Аббревиатура СКНФ расшифровывается как …",
+    "options": [
+      {
+        "text": "Совершенная конъюнктивная нормальная форма",
+        "isCorrect": true
+      },
+      {
+        "text": "Современная конструктивная нормальная форма",
+        "isCorrect": false
+      },
+      {
+        "text": "Суперконъюнктивная нормальная функция",
+        "isCorrect": false
+      },
+      {
+        "text": "Совершенная коллективная нормальная форма",
+        "isCorrect": false
+      },
+      {
+        "text": "Своевременная коррективная нормальная форма",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 221,
+    "question": "Число элементарных конъюнкций в СДНФ функции f(X, Y, Z), заданной столбцом значений , равно",
+    "options": [
+      {
+        "text": "3",
+        "isCorrect": true
+      },
+      {
+        "text": "8",
+        "isCorrect": false
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "text": "может быть различным",
+        "isCorrect": false
+      },
+      {
+        "text": "6",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 223,
+    "question": "Какое из следующих утверждений является тавтологией?",
+    "options": [
+      {
+        "text": "A∨¬A",
+        "isCorrect": true
+      },
+      {
+        "text": "A∧¬A",
+        "isCorrect": false
+      },
+      {
+        "text": "¬A∨B",
+        "isCorrect": false
+      },
+      {
+        "text": "A⇒B",
+        "isCorrect": false
+      },
+      {
+        "text": "A∨B",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 226,
+    "question": "Декартовым произведением множеств А = {4, 5} и В ={2, 6} является",
+    "options": [
+      {
+        "text": "{(4, 2), (4, 6), (5, 2), (5, 6)}",
+        "isCorrect": true
+      },
+      {
+        "text": "{4 • 5 • 2 • 6}",
+        "isCorrect": false
+      },
+      {
+        "text": "{(2,4), (2,5), (6,4), (6,5)}",
+        "isCorrect": false
+      },
+      {
+        "text": "{8, 10, 24, 30}",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 227,
+    "question": "Из двух пар чисел (8, 13) и (13, 11) бинарное отношение R(a, b) = b < a выполняется",
+    "options": [
+      {
+        "text": "только для второй",
+        "isCorrect": true
+      },
+      {
+        "text": "только для первой",
+        "isCorrect": false
+      },
+      {
+        "text": "ни для одной",
+        "isCorrect": false
+      },
+      {
+        "text": "для обеих",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 228,
+    "question": "Найти А\\В, если A = {1,5,8,7}, B = {1,3,7}.",
+    "options": [
+      {
+        "text": "A\\B = {5,8}",
+        "isCorrect": true
+      },
+      {
+        "text": "A\\B = {1,5,8,7}",
+        "isCorrect": false
+      },
+      {
+        "text": "A\\B = {3}",
+        "isCorrect": false
+      },
+      {
+        "text": "A\\B = {5,8,3}",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 229,
+    "question": "Функция, заданная СДНФ f = V X, имеет столбец значений",
+    "options": [
+      {
+        "text": "[1010]T",
+        "isCorrect": true
+      },
+      {
+        "text": "[1011]T",
+        "isCorrect": false
+      },
+      {
+        "text": "[1100]T",
+        "isCorrect": false
+      },
+      {
+        "text": "[1001]T",
+        "isCorrect": false
+      },
+      {
+        "text": "[1101]T",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 230,
+    "question": "A и B - множества действительных чисел: А = [-5, 2], B = (1, 4). Множеству A ∩ B принадлежит число",
+    "options": [
+      {
+        "text": "2",
+        "isCorrect": true
+      },
+      {
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "text": "0",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 231,
+    "question": "A и B - множества действительных чисел: А = (-5, 3], B = (1, 5]. Множеству A \\ B принадлежит число",
+    "options": [
+      {
+        "text": "0",
+        "isCorrect": true
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "text": "5",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 232,
+    "question": "Бинарному отношению удовлетворяют пары",
+    "options": [
+      {
+        "text": "(13, 17) и (6, 10)",
+        "isCorrect": true
+      },
+      {
+        "text": "(6, 10) и (14, 19)",
+        "isCorrect": false
+      },
+      {
+        "text": "(17, 13) и (10, 6)",
+        "isCorrect": false
+      },
+      {
+        "text": "(6, 10) и (17, 13)",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 233,
+    "question": "Для функции f(X) = X2 /(2Х-1) суперпозиция f(X3) равна",
+    "options": [
+      {
+        "text": "Х6 / (2Х3 -1)",
+        "isCorrect": true
+      },
+      {
+        "text": "Х6 / (8Х3 -1)",
+        "isCorrect": false
+      },
+      {
+        "text": "Х3 / (8Х3 -1)",
+        "isCorrect": false
+      },
+      {
+        "text": "Х8 / (2Х3 -1)",
+        "isCorrect": false
+      },
+      {
+        "text": "Х5/ (2Х3 -1)",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 234,
+    "question": "Число элементарных конъюнкций в СДНФ функции равно",
+    "options": [
+      {
+        "text": "3",
+        "isCorrect": true
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "text": "0",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 235,
+    "question": "Даны высказывания: a: «диагонали ромба взаимно перпендикулярны», b: «число 20 делится на 3 без остатка» А) высказывание b → a истинно В) высказывание a V b истинно",
+    "options": [
+      {
+        "text": "A – да, B – да",
+        "isCorrect": true
+      },
+      {
+        "text": "A – нет, B – нет",
+        "isCorrect": false
+      },
+      {
+        "text": "A – да, B – нет",
+        "isCorrect": false
+      },
+      {
+        "text": "A – нет, B – да",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 236,
+    "question": "Эквивалентность двух высказываний «Берлин - столица Франции» и «3 > 5»",
+    "options": [
+      {
+        "text": "истинна",
+        "isCorrect": true
+      },
+      {
+        "text": "ложна",
+        "isCorrect": false
+      },
+      {
+        "text": "может быть как истинной, так и ложной",
+        "isCorrect": false
+      },
+      {
+        "text": "не имеет смысла, так как составляющие высказывания содержательно не связаны друг с другом",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 237,
+    "question": "Число строк в таблице булевой функции f(X, Y, Z) равно",
+    "options": [
+      {
+        "text": "8",
+        "isCorrect": true
+      },
+      {
+        "text": "9",
+        "isCorrect": false
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "text": "6",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 238,
+    "question": "Какое из следующих утверждений верно?",
+    "options": [
+      {
+        "text": "Пустое множество является подмножеством любого множества",
+        "isCorrect": true
+      },
+      {
+        "text": "Пустое множество — это множество, содержащее 0",
+        "isCorrect": false
+      },
+      {
+        "text": "Пустое множество не является подмножеством никакого множества",
+        "isCorrect": false
+      },
+      {
+        "text": "Пустое множество содержит хотя бы один элемент",
+        "isCorrect": false
+      },
+      {
+        "text": "Пустое множество и универсальное множество — это одно и то же",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 239,
+    "question": "Каким свойством обладает множество натуральных чисел?",
+    "options": [
+      {
+        "text": "Оно конечно",
+        "isCorrect": true
+      },
+      {
+        "text": "Оно бесконечно",
+        "isCorrect": false
+      },
+      {
+        "text": "Оно пустое",
+        "isCorrect": false
+      },
+      {
+        "text": "Оно подмножество рациональных чисел",
+        "isCorrect": false
+      },
+      {
+        "text": "Оно подмножество комплексных чисел",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 240,
+    "question": "Множество всех подмножеств множества называется:",
+    "options": [
+      {
+        "text": "Булеаном",
+        "isCorrect": true
+      },
+      {
+        "text": "Мощностью множества",
+        "isCorrect": false
+      },
+      {
+        "text": "Декартовым произведением",
+        "isCorrect": false
+      },
+      {
+        "text": "Универсальным множеством",
+        "isCorrect": false
+      },
+      {
+        "text": "Симметрической разностью",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 241,
+    "question": "Декартово произведение множеств A и B обозначается как:",
+    "options": [
+      {
+        "text": "A×B",
+        "isCorrect": true
+      },
+      {
+        "text": "A+B",
+        "isCorrect": false
+      },
+      {
+        "text": "A−B",
+        "isCorrect": false
+      },
+      {
+        "text": "A∪B",
+        "isCorrect": false
+      },
+      {
+        "text": "A∩BA",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 242,
+    "question": "Объединение множеств A и B записывается как:",
+    "options": [
+      {
+        "text": "A∪B",
+        "isCorrect": true
+      },
+      {
+        "text": "A∩B",
+        "isCorrect": false
+      },
+      {
+        "text": "A−B",
+        "isCorrect": false
+      },
+      {
+        "text": "A∖B",
+        "isCorrect": false
+      },
+      {
+        "text": "A=B",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 243,
+    "question": "Какие пары в бинарном отношении соответствуют функции?",
+    "options": [
+      {
+        "text": "Когда каждое значение из области определения соответствует только одному значению",
+        "isCorrect": true
+      },
+      {
+        "text": "Когда одно значение из области определения соответствует нескольким значениям",
+        "isCorrect": false
+      },
+      {
+        "text": "Когда несколько значений из области определения соответствуют одному значению",
+        "isCorrect": false
+      },
+      {
+        "text": "Когда одно значение из области определения соответствует не более чем одному значению",
+        "isCorrect": false
+      },
+      {
+        "text": "Когда функция определена на всех элементах области определения",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 244,
+    "question": "Отношение R называется симметричным, если:",
+    "options": [
+      {
+        "text": "aRb следует из bRa",
+        "isCorrect": true
+      },
+      {
+        "text": "aRa для всех a∈A",
+        "isCorrect": false
+      },
+      {
+        "text": "aRb следует из a≠b",
+        "isCorrect": false
+      },
+      {
+        "text": "aRb не следует из bRa",
+        "isCorrect": false
+      },
+      {
+        "text": "aRb всегда истинно",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 245,
+    "question": "Транзитивность бинарного отношения означает, что:",
+    "options": [
+      {
+        "text": "Если aRb и bRc, то aRc",
+        "isCorrect": true
+      },
+      {
+        "text": "Если aRb, то bRa",
+        "isCorrect": false
+      },
+      {
+        "text": "Если a=b, то aRc",
+        "isCorrect": false
+      },
+      {
+        "text": "aRb и bRa всегда ложны",
+        "isCorrect": false
+      },
+      {
+        "text": "Если a≠b, то aRc",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 246,
+    "question": "Отношением нестрогого порядка называется:",
+    "options": [
+      {
+        "text": "Рефлексивным, антисимметричным, транзитивным",
+        "isCorrect": true
+      },
+      {
+        "text": "Рефлексивным, симметричным, транзитивным",
+        "isCorrect": false
+      },
+      {
+        "text": "Симметричным, антисимметричным, рефлексивным",
+        "isCorrect": false
+      },
+      {
+        "text": "Антисимметричным, симметричным, транзитивным",
+        "isCorrect": false
+      },
+      {
+        "text": "Рефлексивным, антисимметричным, симметричным",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 248,
+    "question": "Какая логическая операция является обратной к конъюнкции?",
+    "options": [
+      {
+        "text": "Штрих Шеффера",
+        "isCorrect": true
+      },
+      {
+        "text": "Импликация",
+        "isCorrect": false
+      },
+      {
+        "text": "Дизъюнкция",
+        "isCorrect": false
+      },
+      {
+        "text": "Эквиваленция",
+        "isCorrect": false
+      },
+      {
+        "text": "Инверсия",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 249,
+    "question": "Какой из следующих законов соответствует закону двойного отрицания?",
+    "options": [
+      {
+        "text": "¬¬A=A",
+        "isCorrect": true
+      },
+      {
+        "text": "¬(A∧B)= ¬A∨¬B",
+        "isCorrect": false
+      },
+      {
+        "text": "A⇒B=¬A∨B",
+        "isCorrect": false
+      },
+      {
+        "text": "A∨¬A=0",
+        "isCorrect": false
+      },
+      {
+        "text": "A∧¬A=1",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 250,
+    "question": "Аббревиатура СДНФ расшифровывается как …",
+    "options": [
+      {
+        "text": "Совершенная дизъюнктивная нормальная форма",
+        "isCorrect": true
+      },
+      {
+        "text": "Современная дифференциальная нормальная форма",
+        "isCorrect": false
+      },
+      {
+        "text": "Совершенная дифференциальная нормальная функция",
+        "isCorrect": false
+      },
+      {
+        "text": "Совершенная диффузионная нормальная форма",
+        "isCorrect": false
+      },
+      {
+        "text": "Своевременная дизъюнктивная нормальная форма",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 251,
+    "question": "Число элементарных конъюнкций в СДНФ функции f (X, Y, Z), заданной столбцом значений , равно",
+    "options": [
+      {
+        "text": "5",
+        "isCorrect": true
+      },
+      {
+        "text": "может быть различным",
+        "isCorrect": false
+      },
+      {
+        "text": "8",
+        "isCorrect": false
+      },
+      {
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 252,
+    "question": "Неопределенное высказывание «если х или у - ложны, то х не эквивалентно у» записывается формулой",
+    "options": [
+      {
+        "text": "(x V у = 0) → ¬(х ↔ y)",
+        "isCorrect": true
+      },
+      {
+        "text": "(x V у = 1) → (х & y = 1)",
+        "isCorrect": false
+      },
+      {
+        "text": "(x = 0) ↔ (y = 0)",
+        "isCorrect": false
+      },
+      {
+        "text": "(х V y = 1) ↔ (x → у)",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 253,
+    "question": "Отрицание утверждения A∧B эквивалентно:",
+    "options": [
+      {
+        "text": "¬A∨¬B",
+        "isCorrect": true
+      },
+      {
+        "text": "¬A∧¬B",
+        "isCorrect": false
+      },
+      {
+        "text": "A∨B",
+        "isCorrect": false
+      },
+      {
+        "text": "¬A∨B",
+        "isCorrect": false
+      },
+      {
+        "text": "A∧¬B",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 257,
+    "question": "Из двух пар чисел (8, 3) и (10, 6) бинарное отношение R (a, b) = b < a выполняется",
+    "options": [
+      {
+        "text": "для обеих",
+        "isCorrect": true
+      },
+      {
+        "text": "ни для одной",
+        "isCorrect": false
+      },
+      {
+        "text": "только для второй",
+        "isCorrect": false
+      },
+      {
+        "text": "только для первой",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 259,
+    "question": "Функция, заданная СДНФ f = Y V X, имеет столбец значений",
+    "options": [
+      {
+        "text": "[0110]T",
+        "isCorrect": true
+      },
+      {
+        "text": "[0111]T",
+        "isCorrect": false
+      },
+      {
+        "text": "[0011]T",
+        "isCorrect": false
+      },
+      {
+        "text": "[0101]T",
+        "isCorrect": false
+      },
+      {
+        "text": "[1101]T",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 260,
+    "question": "A и B - множества действительных чисел: А = [-5,2], B = (1,4). Множеству A ∪ B не принадлежит число",
+    "options": [
+      {
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "text": "3",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 261,
+    "question": "A и B - множества действительных чисел: А = [-7, 3], B = [-1, 6]. Множеству B \\ A принадлежит число",
+    "options": [
+      {
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "text": "-2",
+        "isCorrect": false
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 262,
+    "question": "A и B - множества действительных чисел: А = [0;7], B = (5; 7]. Множество A \\ B равно",
+    "options": [
+      {
+        "text": "[0, 5]",
+        "isCorrect": true
+      },
+      {
+        "text": "(0, 5]",
+        "isCorrect": false
+      },
+      {
+        "text": "[0, 5)",
+        "isCorrect": false
+      },
+      {
+        "text": "Ø",
+        "isCorrect": false
+      },
+      {
+        "text": "[0, 7]",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 263,
+    "question": "Бинарному отношению R(a,b):(b-a=4) удовлетворяют пары:",
+    "options": [
+      {
+        "text": "(11,15) и (17,21)",
+        "isCorrect": true
+      },
+      {
+        "text": "(13,17) и (17,13)",
+        "isCorrect": false
+      },
+      {
+        "text": "(13,9) и (10,14)",
+        "isCorrect": false
+      },
+      {
+        "text": "(5,9) и (19,24)",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 264,
+    "question": "Для функции f(X) = X2 /(2Х-1) суперпозиция f(X2) равна",
+    "options": [
+      {
+        "text": "Х4 / (2Х2 -1)",
+        "isCorrect": true
+      },
+      {
+        "text": "Х4 / (4Х2 -1)",
+        "isCorrect": false
+      },
+      {
+        "text": "Х2 / (2Х2 -1)",
+        "isCorrect": false
+      },
+      {
+        "text": "Х2 / (4Х2 -1)",
+        "isCorrect": false
+      },
+      {
+        "text": "Х2 / (Х2 -1)",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 265,
+    "question": "Число элементарных конъюнкций в СДНФ функции равно",
+    "options": [
+      {
+        "text": "2",
+        "isCorrect": true
+      },
+      {
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "text": "0",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 266,
+    "question": "Даны высказывания: a: «Париж – столица Германии», b: «13 – четное число». А) импликация a → b истинна В) импликация b → a истинна",
+    "options": [
+      {
+        "text": "A – да, B – да",
+        "isCorrect": true
+      },
+      {
+        "text": "A – да, B – нет",
+        "isCorrect": false
+      },
+      {
+        "text": "A – нет, B – нет",
+        "isCorrect": false
+      },
+      {
+        "text": "A – нет, B – да",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 267,
+    "question": "Эквивалентность двух высказываний «Берлин - столица Франции» и «5 >3»",
+    "options": [
+      {
+        "text": "ложна",
+        "isCorrect": true
+      },
+      {
+        "text": "истинна",
+        "isCorrect": false
+      },
+      {
+        "text": "может быть как истинной, так и ложной",
+        "isCorrect": false
+      },
+      {
+        "text": "не имеет смысла, так как составляющие высказывания содержательно не связаны друг с другом",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 268,
+    "question": "Число строк в таблице булевой функции f (X, Y) равно",
+    "options": [
+      {
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "text": "8",
+        "isCorrect": false
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "text": "16",
+        "isCorrect": false
+      },
+      {
+        "text": "6",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 269,
+    "question": "Число элементарных конъюнкций в СДНФ функции f = [01001010], заданной столбцом значений, равно",
+    "options": [
+      {
+        "text": "3",
+        "isCorrect": true
+      },
+      {
+        "text": "8",
+        "isCorrect": false
+      },
+      {
+        "text": "может быть различным",
+        "isCorrect": false
+      },
+      {
+        "text": "6",
+        "isCorrect": false
+      },
+      {
+        "text": "5",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 270,
+    "question": "Для функции f(X) = X3 суперпозиция f(f(X)) равна",
+    "options": [
+      {
+        "text": "Х9",
+        "isCorrect": true
+      },
+      {
+        "text": "Х8",
+        "isCorrect": false
+      },
+      {
+        "text": "Х6",
+        "isCorrect": false
+      },
+      {
+        "text": "Х0",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 271,
+    "question": "Найти декартово произведение множеств A={a,s,h}, B={a}.",
+    "options": [
+      {
+        "text": "AxB={(a, a), (s, a), (h, a)}",
+        "isCorrect": true
+      },
+      {
+        "text": "AxB={(s, a), (h, a)}",
+        "isCorrect": false
+      },
+      {
+        "text": "AxB={(a, a)}",
+        "isCorrect": false
+      },
+      {
+        "text": "AxB={(a, a), (a, s), (a, h)}",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 272,
+    "question": "Круги, с помощью которых изображают операции над множествами, называются ...?",
+    "options": [
+      {
+        "text": "круги Эйлера",
+        "isCorrect": true
+      },
+      {
+        "text": "круги Пифагора",
+        "isCorrect": false
+      },
+      {
+        "text": "круги Евклида",
+        "isCorrect": false
+      },
+      {
+        "text": "круги Фалеса",
+        "isCorrect": false
+      },
+      {
+        "text": "круги Эйнштейна",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 273,
+    "question": "Число элементарных конъюнкций в СДНФ функции f (X, Y, Z), заданной столбцом значений , равно",
+    "options": [
+      {
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "text": "может быть различным",
+        "isCorrect": false
+      },
+      {
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "text": "8",
+        "isCorrect": false
+      },
+      {
+        "text": "5",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 274,
+    "question": "Подмножество пар (a,b)R прямого произведения M1×M2, где R⊆ M1×M2",
+    "options": [
+      {
+        "text": "бинарное отношение",
+        "isCorrect": true
+      },
+      {
+        "text": "унарное отношение",
+        "isCorrect": false
+      },
+      {
+        "text": "n-местное отношение",
+        "isCorrect": false
+      },
+      {
+        "text": "составное отношение",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 275,
+    "question": "Булеан -это",
+    "options": [
+      {
+        "text": "множество всех подмножеств, состоящих из элементов множества U",
+        "isCorrect": true
+      },
+      {
+        "text": "множество всех подмножеств, не включенных в U",
+        "isCorrect": false
+      },
+      {
+        "text": "подмножество множества U",
+        "isCorrect": false
+      },
+      {
+        "text": "пустое множество",
+        "isCorrect": false
+      },
+      {
+        "text": "множество, элементами которого являются не пустые подмножества",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 276,
+    "question": "Если для любых a,b,c выполняется условие a (b ψ c) =(a b) ψ (a c) относительно операции , то бинарная операция",
+    "options": [
+      {
+        "text": "дистрибутивна слева",
+        "isCorrect": true
+      },
+      {
+        "text": "коммутативна",
+        "isCorrect": false
+      },
+      {
+        "text": "дистрибутивна справа",
+        "isCorrect": false
+      },
+      {
+        "text": "ассоциативна",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 277,
+    "question": "Какие из приведенных определений множеств являются некорректными?",
+    "options": [
+      {
+        "text": "В=",
+        "isCorrect": true
+      },
+      {
+        "text": "А=",
+        "isCorrect": false
+      },
+      {
+        "text": "С=х : х А",
+        "isCorrect": false
+      },
+      {
+        "text": "D = А,С",
+        "isCorrect": false
+      },
+      {
+        "text": "Е = n: n C",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 278,
+    "question": "Отрицанием высказывания Р называется",
+    "options": [
+      {
+        "text": "высказывание, истинное, когда высказывание Р ложное и ложно - в противном случае",
+        "isCorrect": true
+      },
+      {
+        "text": "высказывание, ложное в случае, когда оба высказывания ложны, и истинное – во всех других случаях.",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание, ложное, когда Р истинно, а Q ложно; во всех других случаях – истинное.",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание, ложное, когда высказывание Р истинно и истинное - в противном случае",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 279,
+    "question": "Дополнением множества А называется",
+    "options": [
+      {
+        "text": "множество всех элементов, не принадлежащих А, но принадлежащих U",
+        "isCorrect": true
+      },
+      {
+        "text": "множество, состоящее из всех тех и только тех элелементов, которые принадлежат и А, и В",
+        "isCorrect": false
+      },
+      {
+        "text": "множество, состоящее из всех тех элементов, которые принадлежат хотя бы одному из множеств А, В",
+        "isCorrect": false
+      },
+      {
+        "text": "множество всех тех и только тех элементов А, которые не содержатся в В",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 280,
+    "question": "Высказывание, не содержащее логических связок, называется",
+    "options": [
+      {
+        "text": "простым высказыванием",
+        "isCorrect": true
+      },
+      {
+        "text": "логическим представлением",
+        "isCorrect": false
+      },
+      {
+        "text": "сложным высказыванием",
+        "isCorrect": false
+      },
+      {
+        "text": "логикой высказываний",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 281,
+    "question": "Пусть U = {1,2,3,4,5,6}; A = {1,2,3}; B = {1,3,5,6}; C = {4,5,6}. Найти множество",
+    "options": [
+      {
+        "text": "{4,5,6}",
+        "isCorrect": true
+      },
+      {
+        "text": "{3,4,5,6}",
+        "isCorrect": false
+      },
+      {
+        "text": "{2,3,4,5,6}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2,3,6}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 282,
+    "question": "Если имеет место а R a для любого аМ, то R обладает свойством…",
+    "options": [
+      {
+        "text": "рефлексивности",
+        "isCorrect": true
+      },
+      {
+        "text": "антирефлексивности",
+        "isCorrect": false
+      },
+      {
+        "text": "симметричности",
+        "isCorrect": false
+      },
+      {
+        "text": "антисимметричности",
+        "isCorrect": false
+      },
+      {
+        "text": "транзитивности",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 283,
+    "question": "Если для любых a,b,c из M выполняется условие (a b) c =a ( b c) , то бинарная операция",
+    "options": [
+      {
+        "text": "ассоциативна",
+        "isCorrect": true
+      },
+      {
+        "text": "коммутативна",
+        "isCorrect": false
+      },
+      {
+        "text": "дистрибутивна справа",
+        "isCorrect": false
+      },
+      {
+        "text": "дистрибутивна слева",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 284,
+    "question": "Пусть X={a,c}, Y={a,b,d} , Z={b,c}. Найти множество (X \\ Z) (Y \\ Z)",
+    "options": [
+      {
+        "text": "{b, d}",
+        "isCorrect": true
+      },
+      {
+        "text": "{a,d}",
+        "isCorrect": false
+      },
+      {
+        "text": "{a}",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 285,
+    "question": "Вычислить значение функции f(x1, x2, x3)= ((x2x3)& x1) ((x1∨x3)⊕x2) на наборе (0,1,1)",
+    "options": [
+      {
+        "text": "высказывание истинное",
+        "isCorrect": true
+      },
+      {
+        "text": "высказывание ложное",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание правильное",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание возможное",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание истинное и правильное",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 286,
+    "question": "Пусть А={1,2} , B={2,3}. Найти",
+    "options": [
+      {
+        "text": "{1,3}",
+        "isCorrect": true
+      },
+      {
+        "text": "{2,3}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2,3}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1}",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 287,
+    "question": "Пусть U={a,b,c}. Мощность множества булеана |β(U)| равна:",
+    "options": [
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": true
+      },
+      {
+        "text": "(U)=5",
+        "isCorrect": false
+      },
+      {
+        "text": "(U)=6",
+        "isCorrect": false
+      },
+      {
+        "text": "(U)=7",
+        "isCorrect": false
+      },
+      {
+        "text": "(U)=4",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 288,
+    "question": "Отношения – это:",
+    "options": [
+      {
+        "text": "способ задания взаимосвязей между элементами множества",
+        "isCorrect": true
+      },
+      {
+        "text": "способ задания множества",
+        "isCorrect": false
+      },
+      {
+        "text": "логические высказывания",
+        "isCorrect": false
+      },
+      {
+        "text": "операции множеств",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 289,
+    "question": "Дизъюнкцией двух высказываний Р и Q называется",
+    "options": [
+      {
+        "text": "высказывание, ложное в случае, когда оба высказывания ложны, и истинное – во всех других случаях.",
+        "isCorrect": true
+      },
+      {
+        "text": "высказывание, ложное, когда Р истинно, а Q ложно; во всех других случаях – истинное.",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание, истинное, когда оба высказывания истинны, и ложное – во всех других случаях.",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание, ложное, когда Q истинно, а Р ложно; во всех других случаях –истинное.",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 290,
+    "question": "Эквивалентностью двух высказываний P и Q называется",
+    "options": [
+      {
+        "text": "высказывание, истинное, когда истинностные значения Р и Q совпадают, и ложное – в противном случае",
+        "isCorrect": true
+      },
+      {
+        "text": "высказывание ложное в случае, когда оба высказывания ложны, и истинное – во всех других случаях.",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание ложное, когда Р истинно, а Q ложно; во всех других случаях – истинное.",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание истинное, когда оба высказывания истинны, и ложное – во всех других случаях.",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание, ложное, когда Q истинно, а Р ложно; во всех других случаях –истинное.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 291,
+    "question": "Диаграммы Венна – это:",
+    "options": [
+      {
+        "text": "геометрические представления множеств",
+        "isCorrect": true
+      },
+      {
+        "text": "представления множеств с помощью символов",
+        "isCorrect": false
+      },
+      {
+        "text": "представления множеств с помощью операций",
+        "isCorrect": false
+      },
+      {
+        "text": "гистограммы",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 292,
+    "question": "Свойством симметричности обладает бинарное отношение",
+    "options": [
+      {
+        "text": "«быть равным»",
+        "isCorrect": true
+      },
+      {
+        "text": "«быть начальником»",
+        "isCorrect": false
+      },
+      {
+        "text": "«быть моложе»",
+        "isCorrect": false
+      },
+      {
+        "text": "«быть меньше»",
+        "isCorrect": false
+      },
+      {
+        "text": "«быть сыном»",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 293,
+    "question": "Если а R b влечет b R a, то R обладает свойством…",
+    "options": [
+      {
+        "text": "симметричности",
+        "isCorrect": true
+      },
+      {
+        "text": "рефлексивности",
+        "isCorrect": false
+      },
+      {
+        "text": "антирефлексивности",
+        "isCorrect": false
+      },
+      {
+        "text": "антисимметричности",
+        "isCorrect": false
+      },
+      {
+        "text": "транзитивности",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 294,
+    "question": "Если А В и А В, то множества А называется",
+    "options": [
+      {
+        "text": "нестрогим подмножеством",
+        "isCorrect": true
+      },
+      {
+        "text": "строгим подмножеством",
+        "isCorrect": false
+      },
+      {
+        "text": "элементом множества В",
+        "isCorrect": false
+      },
+      {
+        "text": "принадлежащим множеству В",
+        "isCorrect": false
+      },
+      {
+        "text": "не включенным в множество В",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 295,
+    "question": "Свойства отношения, заданного на множестве элементов структуры: R – «быть начальником»",
+    "options": [
+      {
+        "text": "антирефлексивно, антисимметрично, транзитивно, нерефлексивно, несимметрично",
+        "isCorrect": true
+      },
+      {
+        "text": "рефлексивно, симметрично, транзитивно",
+        "isCorrect": false
+      },
+      {
+        "text": "нерефлексивно, симметрично, нетранзитивно",
+        "isCorrect": false
+      },
+      {
+        "text": "рефлексивно, симметрично, нетранзитивно",
+        "isCorrect": false
+      },
+      {
+        "text": "антирефлексивно, симметрично, нетранзитивно, рефлексивно, антисимметрично",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 296,
+    "question": "Если R-1 = {(a,b): (b,a) R}, то R-1 называют:",
+    "options": [
+      {
+        "text": "обратным отношением",
+        "isCorrect": true
+      },
+      {
+        "text": "обратным множеством",
+        "isCorrect": false
+      },
+      {
+        "text": "множеством обратных элементов",
+        "isCorrect": false
+      },
+      {
+        "text": "составным отношением",
+        "isCorrect": false
+      },
+      {
+        "text": "эквивалентностью",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 297,
+    "question": "Выражение R1 \\ R2 = {(a,b): (a,b) R1 и (a,b) ∉R2} означает:",
+    "options": [
+      {
+        "text": "разность бинарных отношений",
+        "isCorrect": true
+      },
+      {
+        "text": "пересечение бинарных отношений",
+        "isCorrect": false
+      },
+      {
+        "text": "дополнение бинарного отношения",
+        "isCorrect": false
+      },
+      {
+        "text": "объединение бинарных отношений",
+        "isCorrect": false
+      },
+      {
+        "text": "сумма бинарных отношений",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 299,
+    "question": "Функцию, все аргументы и значения которой принадлежат одному и тому же множеству называют",
+    "options": [
+      {
+        "text": "операцией",
+        "isCorrect": true
+      },
+      {
+        "text": "соответствием",
+        "isCorrect": false
+      },
+      {
+        "text": "композицией",
+        "isCorrect": false
+      },
+      {
+        "text": "сюръективным функциональным соответствием",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 300,
+    "question": "Логические связки соответственно ∨, , обозначаются:",
+    "options": [
+      {
+        "text": "дизъюнкция, отрицание, импликация",
+        "isCorrect": true
+      },
+      {
+        "text": "дизъюнкция, конъюнкция, эквивалентность",
+        "isCorrect": false
+      },
+      {
+        "text": "конъюнкция, импликация, неравнозначность",
+        "isCorrect": false
+      },
+      {
+        "text": "конъюнкция, неравнозначность, эквивалентность",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 301,
+    "question": "Пусть U={a,b,c,d} , X={a,c}, Y={a,b,d}. Найти множество Х",
+    "options": [
+      {
+        "text": "{c}",
+        "isCorrect": true
+      },
+      {
+        "text": "{a,c}",
+        "isCorrect": false
+      },
+      {
+        "text": "{a,b,d}",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 302,
+    "question": "Представить логической формулой следующее сложное высказывание: «этот человек студент или предприниматель»",
+    "options": [
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": true
+      },
+      {
+        "text": "A B",
+        "isCorrect": false
+      },
+      {
+        "text": "A ∧ B",
+        "isCorrect": false
+      },
+      {
+        "text": "A B",
+        "isCorrect": false
+      },
+      {
+        "text": "A ⊕ B",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 303,
+    "question": "Способы задания бинарных отношений:",
+    "options": [
+      {
+        "text": "порождающая процедура, описание характеристических свойств, список пар, матрица",
+        "isCorrect": true
+      },
+      {
+        "text": "матрица, перечисление",
+        "isCorrect": false
+      },
+      {
+        "text": "порождающая процедура, список пар, матрица",
+        "isCorrect": false
+      },
+      {
+        "text": "описание характеристических свойств, перечисление, матрица",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 304,
+    "question": "Задать в явном виде множество , если U={10,15,30}",
+    "options": [
+      {
+        "text": "(U)={{10},{15},{30}, {10,15}, {10,30}, {15,30},{10,15,30},}",
+        "isCorrect": true
+      },
+      {
+        "text": "(U)={{10},{15},{30}}",
+        "isCorrect": false
+      },
+      {
+        "text": "(U)={{ },{10,15,30}, {30,10},{30,15},{15,10},{10},{15},{30}}}",
+        "isCorrect": false
+      },
+      {
+        "text": "(U)={{10},{10,15},{15,30}, {15},{30} ,{10,30}}",
+        "isCorrect": false
+      },
+      {
+        "text": "(U)={{ },{10},{30}, {10,15},{15},{15,30},{10,30}}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 305,
+    "question": "Если для любых a,b,c выполняется условие (a ψ b) c =(a с) ψ (b c) относительно операции , то бинарная операция",
+    "options": [
+      {
+        "text": "дистрибутивна справа",
+        "isCorrect": true
+      },
+      {
+        "text": "коммутативна",
+        "isCorrect": false
+      },
+      {
+        "text": "ассоциативна",
+        "isCorrect": false
+      },
+      {
+        "text": "дистрибутивна слева",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 306,
+    "question": "Множество – это:",
+    "options": [
+      {
+        "text": "набор каких-либо объектов, обладающих общим свойством, относительно которого они объединяются",
+        "isCorrect": true
+      },
+      {
+        "text": "совокупность объектов",
+        "isCorrect": false
+      },
+      {
+        "text": "двумерный массив данных",
+        "isCorrect": false
+      },
+      {
+        "text": "совокупность объектов, обладающих различными свойствами",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 307,
+    "question": "Импликацией двух высказываний P и Q называется",
+    "options": [
+      {
+        "text": "высказывание ложное, когда Р истинно, а Q ложно; во всех других случаях – истинное.",
+        "isCorrect": true
+      },
+      {
+        "text": "высказывание ложное в случае, когда оба высказывания ложны, и истинное – во всех других случаях.",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание истинное, когда оба высказывания истинны, и ложное – во всех других случаях.",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание, истинное, когда Q истинно, а Р ложно; во всех других случаях –ложное.",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание, истинное, когда истинностные значения Р и Q совпадают, и ложное – в противном случае",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 308,
+    "question": "Разностью множеств А и В называется",
+    "options": [
+      {
+        "text": "множество всех тех и только тех элементов А, которые не содержатся в В",
+        "isCorrect": true
+      },
+      {
+        "text": "множество, состоящее из всех тех и только тех элементов, которые принадлежат и А, и В",
+        "isCorrect": false
+      },
+      {
+        "text": "множество, состоящее из всех тех элементов, которые принадлежат хотя бы одному из множеств А, В",
+        "isCorrect": false
+      },
+      {
+        "text": "множество всех элементов, не принадлежащих А, но принадлежащих U",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 309,
+    "question": "Алгебра логики – это:",
+    "options": [
+      {
+        "text": "алгебра, образованная множеством В={0,1} вместе со всеми возможными операциями на нем",
+        "isCorrect": true
+      },
+      {
+        "text": "алгебра, образованная множеством В={-1,1} вместе со всеми возможными операциями на нем",
+        "isCorrect": false
+      },
+      {
+        "text": "алгебра, образованная множеством В={1,1} вместе со всеми возможными операциями на нем",
+        "isCorrect": false
+      },
+      {
+        "text": "алгебра, образованная множеством В={0,0} вместе со всеми возможными операциями на нем",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 310,
+    "question": "Пусть A = {1,2,3}; C = {4,5,6}. Найти множество",
+    "options": [
+      {
+        "text": "{1,2,3,5,6}",
+        "isCorrect": true
+      },
+      {
+        "text": "{3,4,5,6}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2,3,4,5,6}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2,3,6}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 311,
+    "question": "Если а R b и b R a влекут а=b, т.е. ни для каких различающихся элементов а и b (аb) не выполняется одновременно а R b и b R a, то R обладает свойством…",
+    "options": [
+      {
+        "text": "антисимметричности",
+        "isCorrect": true
+      },
+      {
+        "text": "рефлексивности",
+        "isCorrect": false
+      },
+      {
+        "text": "антирефлексивности",
+        "isCorrect": false
+      },
+      {
+        "text": "симметричности",
+        "isCorrect": false
+      },
+      {
+        "text": "транзитивности",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 312,
+    "question": "Если для любых a,b,c из M выполняется условие a b = b a , то бинарная операция",
+    "options": [
+      {
+        "text": "коммутативна",
+        "isCorrect": true
+      },
+      {
+        "text": "дистрибутивна справа",
+        "isCorrect": false
+      },
+      {
+        "text": "ассоциативна",
+        "isCorrect": false
+      },
+      {
+        "text": "дистрибутивна слева",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 313,
+    "question": "Пусть U ={1,2,3,4,5}, A={1,4,5}, B={2,5}, C= {1}. Найти",
+    "options": [
+      {
+        "text": "{1,2,5}",
+        "isCorrect": true
+      },
+      {
+        "text": "{1,3,4,5}",
+        "isCorrect": false
+      },
+      {
+        "text": "{5}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2,4}",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 314,
+    "question": "Функция алгебры логики f от n переменных f(x1,x2,…,xn) – это:",
+    "options": [
+      {
+        "text": "n-арная логическая операция на В",
+        "isCorrect": true
+      },
+      {
+        "text": "логическая операция на В",
+        "isCorrect": false
+      },
+      {
+        "text": "бинарная операция",
+        "isCorrect": false
+      },
+      {
+        "text": "унарное отношение на В",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 315,
+    "question": "Пусть U={a,b,c,d} , X={a,c}, Y={a,b,d}. Найти множество",
+    "options": [
+      {
+        "text": "{b,c,d}",
+        "isCorrect": true
+      },
+      {
+        "text": "{a,c,d}",
+        "isCorrect": false
+      },
+      {
+        "text": "{b, d}",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 316,
+    "question": "Универсальное множество – это такое множество, что:",
+    "options": [
+      {
+        "text": "все рассматриваемые множества являются его подмножествами",
+        "isCorrect": true
+      },
+      {
+        "text": "только некоторые рассматриваемые множества являются его подмножествами",
+        "isCorrect": false
+      },
+      {
+        "text": "не обладает никаким свойством",
+        "isCorrect": false
+      },
+      {
+        "text": "обладает свойством общности",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 317,
+    "question": "Представить логической формулой следующее сложное высказывание: «Если при выполнении программы отклонения контролируемых параметров превышает предусмотренные нормы, то требуется оперативная корректировка программы или уточнение стандартов»",
+    "options": [
+      {
+        "text": "AB ∨C",
+        "isCorrect": true
+      },
+      {
+        "text": "A(B ∧C)",
+        "isCorrect": false
+      },
+      {
+        "text": "A∨ (B C)",
+        "isCorrect": false
+      },
+      {
+        "text": "A (B ⊕ C)",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 318,
+    "question": "Неравнозначностью двух высказываний P и Q называется",
+    "options": [
+      {
+        "text": "высказывание, истинное, когда истинностные значения P и Q не совпадают, и ложно в противном случае",
+        "isCorrect": true
+      },
+      {
+        "text": "высказывание ложное в случае, когда оба высказывания ложны, и истинное – во всех других случаях.",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание ложное, когда Q истинно, а Р ложно; во всех других случаях – истинное.",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание истинное, когда оба высказывания истинны, и ложное – во всех других случаях.",
+        "isCorrect": false
+      },
+      {
+        "text": "высказывание, ложное, когда Р истинно, а Q ложно; во всех других случаях –истинное.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 319,
+    "question": "Свойством транзитивности обладает бинарное отношение",
+    "options": [
+      {
+        "text": "все ответы верны",
+        "isCorrect": true
+      },
+      {
+        "text": "«быть равным»",
+        "isCorrect": false
+      },
+      {
+        "text": "«быть начальником»",
+        "isCorrect": false
+      },
+      {
+        "text": "«жить в одном городе»",
+        "isCorrect": false
+      },
+      {
+        "text": "«быть братом»",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 320,
+    "question": "Если ни для какого аМ не выполняется а R a, то R обладает свойством…",
+    "options": [
+      {
+        "text": "антирефлексивности",
+        "isCorrect": true
+      },
+      {
+        "text": "рефлексивности",
+        "isCorrect": false
+      },
+      {
+        "text": "симметричности",
+        "isCorrect": false
+      },
+      {
+        "text": "антисимметричности",
+        "isCorrect": false
+      },
+      {
+        "text": "транзитивности",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 321,
+    "question": "Если а R b и b R с влекут а R с, то R обладает свойством…",
+    "options": [
+      {
+        "text": "транзитивности",
+        "isCorrect": true
+      },
+      {
+        "text": "рефлексивности",
+        "isCorrect": false
+      },
+      {
+        "text": "антирефлексивности",
+        "isCorrect": false
+      },
+      {
+        "text": "симметричности",
+        "isCorrect": false
+      },
+      {
+        "text": "антисимметричности",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 322,
+    "question": "Выражение R1 R2 означает",
+    "options": [
+      {
+        "text": "композиция бинарных отношений",
+        "isCorrect": true
+      },
+      {
+        "text": "суперпозиция бинарных отношений",
+        "isCorrect": false
+      },
+      {
+        "text": "мощность множества",
+        "isCorrect": false
+      },
+      {
+        "text": "объединение бинарных отношений",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 323,
+    "question": "Выражение = U \\ R, где U = M1 M2 (или U=M2) означает",
+    "options": [
+      {
+        "text": "дополнение бинарного отношения",
+        "isCorrect": true
+      },
+      {
+        "text": "разность бинарных отношений",
+        "isCorrect": false
+      },
+      {
+        "text": "пересечение бинарных отношений",
+        "isCorrect": false
+      },
+      {
+        "text": "объединение бинарных отношений",
+        "isCorrect": false
+      },
+      {
+        "text": "сумма бинарных отношений",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 324,
+    "question": "Назвать отношение R(2) , если отношение R означает: «быть сыном»",
+    "options": [
+      {
+        "text": "«быть внуком»",
+        "isCorrect": true
+      },
+      {
+        "text": "«быть братом»",
+        "isCorrect": false
+      },
+      {
+        "text": "«быть отцом»",
+        "isCorrect": false
+      },
+      {
+        "text": "«быть дедом»",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 325,
+    "question": "Пусть А={1,2} , B={2,3}, C={1,3}. Найти (А/В)C.",
+    "options": [
+      {
+        "text": "{1,3}",
+        "isCorrect": true
+      },
+      {
+        "text": "{2,3}",
+        "isCorrect": false
+      },
+      {
+        "text": "{1,2,3}",
+        "isCorrect": false
+      },
+      {
+        "text": "{2}",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 326,
+    "question": "Функции f и g равны, если:",
+    "options": [
+      {
+        "text": "их области определения – одно и то же множество А; для любого а A, f(a)=g(a)",
+        "isCorrect": true
+      },
+      {
+        "text": "их области определения и области значения – одно и то же множество А",
+        "isCorrect": false
+      },
+      {
+        "text": "для любого а,b A, f(a)=g(b)",
+        "isCorrect": false
+      },
+      {
+        "text": "их области определения и области значения совпадают",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 327,
+    "question": "Логические связки соответственно &, ⊕, обозначают:",
+    "options": [
+      {
+        "text": "конъюнкция, неравнозначность, эквивалентность",
+        "isCorrect": true
+      },
+      {
+        "text": "дизъюнкция, конъюнкция, эквивалентность",
+        "isCorrect": false
+      },
+      {
+        "text": "конъюнкция, импликация, неравнозначность",
+        "isCorrect": false
+      },
+      {
+        "text": "дизъюнкция, отрицание, импликация",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 328,
+    "question": "Представить логической формулой следующее сложное высказывание: «не ел - не мог, поел – без ног»",
+    "options": [
+      {
+        "text": "(AB) ( A D)",
+        "isCorrect": true
+      },
+      {
+        "text": "(A∧B) ∧( A ∧D)",
+        "isCorrect": false
+      },
+      {
+        "text": "(A∨B) ( A B)",
+        "isCorrect": false
+      },
+      {
+        "text": "(A ∧B) ( A ∨ D)",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 329,
+    "question": "Операции над частями графа",
+    "options": [
+      {
+        "text": "сумма частей, произведение частей, дополнение к части",
+        "isCorrect": true
+      },
+      {
+        "text": "дополнение к части, разность частей, деление частей",
+        "isCorrect": false
+      },
+      {
+        "text": "сумма частей, возведение частей в степень",
+        "isCorrect": false
+      },
+      {
+        "text": "Объединение, разность, деление",
+        "isCorrect": false
+      },
+      {
+        "text": "Объединение, разность частей",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 330,
+    "question": "В общем виде задать граф – означает",
+    "options": [
+      {
+        "text": "описать множества его вершин и ребер, а также отношение инцидентности",
+        "isCorrect": true
+      },
+      {
+        "text": "описать отношение инцидентности",
+        "isCorrect": false
+      },
+      {
+        "text": "вычисление числа вершин и числа ребер",
+        "isCorrect": false
+      },
+      {
+        "text": "отношение эквивалентности",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 331,
+    "question": "Граф, содержащий направленные ребра с началом v/ и концом v// , называется…",
+    "options": [
+      {
+        "text": "ориентированным",
+        "isCorrect": true
+      },
+      {
+        "text": "мультиграфом",
+        "isCorrect": false
+      },
+      {
+        "text": "кратным",
+        "isCorrect": false
+      },
+      {
+        "text": "конечным",
+        "isCorrect": false
+      },
+      {
+        "text": "полным",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 332,
+    "question": "Граф, содержащий кратные ребра, называется…",
+    "options": [
+      {
+        "text": "мультиграфом",
+        "isCorrect": true
+      },
+      {
+        "text": "ориентированным",
+        "isCorrect": false
+      },
+      {
+        "text": "кратным",
+        "isCorrect": false
+      },
+      {
+        "text": "конечным",
+        "isCorrect": false
+      },
+      {
+        "text": "полным",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 333,
+    "question": "Граф, каждая пара вершин которого соединена ребром, без петель и кратных ребер называется",
+    "options": [
+      {
+        "text": "полным",
+        "isCorrect": true
+      },
+      {
+        "text": "ориентированным",
+        "isCorrect": false
+      },
+      {
+        "text": "мультиграфом",
+        "isCorrect": false
+      },
+      {
+        "text": "кратным",
+        "isCorrect": false
+      },
+      {
+        "text": "конечным",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 334,
+    "question": "Ребра, инцидентные одной и той же паре вершин, называются …",
+    "options": [
+      {
+        "text": "кратными",
+        "isCorrect": true
+      },
+      {
+        "text": "ориентированными",
+        "isCorrect": false
+      },
+      {
+        "text": "пустыми",
+        "isCorrect": false
+      },
+      {
+        "text": "конечными",
+        "isCorrect": false
+      },
+      {
+        "text": "полными",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 335,
+    "question": "Петля – это…",
+    "options": [
+      {
+        "text": "Ребро, концевые вершины которого совпадают",
+        "isCorrect": true
+      },
+      {
+        "text": "Ребро, не инцидентное одной и той же паре вершин",
+        "isCorrect": false
+      },
+      {
+        "text": "Локальная степень",
+        "isCorrect": false
+      },
+      {
+        "text": "Графы, отличающиеся только нумерацией вершин и ребер",
+        "isCorrect": false
+      },
+      {
+        "text": "Нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 336,
+    "question": "Графы, отличающиеся только нумерацией вершин и ребер, называются…",
+    "options": [
+      {
+        "text": "изоморфными",
+        "isCorrect": true
+      },
+      {
+        "text": "ориентированными",
+        "isCorrect": false
+      },
+      {
+        "text": "пустыми",
+        "isCorrect": false
+      },
+      {
+        "text": "кратными",
+        "isCorrect": false
+      },
+      {
+        "text": "смежными",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 337,
+    "question": "Найдите образ отрезка [1,10] при отображении ?",
+    "options": [
+      {
+        "text": "[0,1]",
+        "isCorrect": true
+      },
+      {
+        "text": "[1,10]",
+        "isCorrect": false
+      },
+      {
+        "text": "[-∞; +∞]",
+        "isCorrect": false
+      },
+      {
+        "text": "[-∞; 0]",
+        "isCorrect": false
+      },
+      {
+        "text": "[0; +∞]",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 338,
+    "question": "Найдите прообраз отрезка [-1,1] при отображении ?",
+    "options": [
+      {
+        "text": "Вся числовая ось",
+        "isCorrect": true
+      },
+      {
+        "text": "[1,10]",
+        "isCorrect": false
+      },
+      {
+        "text": "[-π,π]",
+        "isCorrect": false
+      },
+      {
+        "text": "Нет прообраза",
+        "isCorrect": false
+      },
+      {
+        "text": "[0,10]",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 339,
+    "question": "Найдите прообраз отрезка [-1,1] при отображении ?",
+    "options": [
+      {
+        "text": "Вся числовая ось",
+        "isCorrect": true
+      },
+      {
+        "text": "[1,10]",
+        "isCorrect": false
+      },
+      {
+        "text": "[-π,π]",
+        "isCorrect": false
+      },
+      {
+        "text": "Нет прообраза",
+        "isCorrect": false
+      },
+      {
+        "text": "[0,10]",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 340,
+    "question": "Найдите образ отрезка [-/2,+/2] при отображении ?",
+    "options": [
+      {
+        "text": "[-∞; +∞]",
+        "isCorrect": true
+      },
+      {
+        "text": "[0,1]",
+        "isCorrect": false
+      },
+      {
+        "text": "[-1,1]",
+        "isCorrect": false
+      },
+      {
+        "text": "[-∞; 0]",
+        "isCorrect": false
+      },
+      {
+        "text": "[0; +∞]",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 341,
+    "question": "Найдите прообраз отрезка [-∞; +∞] при отображении ?",
+    "options": [
+      {
+        "text": "[0,]",
+        "isCorrect": true
+      },
+      {
+        "text": "[-/2,+/2]",
+        "isCorrect": false
+      },
+      {
+        "text": "[-∞; +∞]",
+        "isCorrect": false
+      },
+      {
+        "text": "[-∞; 0]",
+        "isCorrect": false
+      },
+      {
+        "text": "[0; +∞]",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 342,
+    "question": "Найдите прообраз отрезка [-∞; +∞] при отображении ?",
+    "options": [
+      {
+        "text": "[-/2,+/2]",
+        "isCorrect": true
+      },
+      {
+        "text": "[0,]",
+        "isCorrect": false
+      },
+      {
+        "text": "[-∞; +∞]",
+        "isCorrect": false
+      },
+      {
+        "text": "[-∞; 0]",
+        "isCorrect": false
+      },
+      {
+        "text": "[0; +∞]",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 343,
+    "question": "Пустое множество – это множество, которое",
+    "options": [
+      {
+        "text": "не имеет ни одного элемента",
+        "isCorrect": true
+      },
+      {
+        "text": "имеет только один элемент",
+        "isCorrect": false
+      },
+      {
+        "text": "содержит элемент 0",
+        "isCorrect": false
+      },
+      {
+        "text": "содержит только два элемента 0 и 1",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 346,
+    "question": "Как обозначается слово «следует»?",
+    "options": [
+      {
+        "text": "=>",
+        "isCorrect": true
+      },
+      {
+        "text": ":",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 347,
+    "question": "Как обозначается слово «такое что»?",
+    "options": [
+      {
+        "text": ":",
+        "isCorrect": true
+      },
+      {
+        "text": "=>",
+        "isCorrect": false
+      },
+      {
+        "text": "!",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 348,
+    "question": "Как обозначается слово «тогда и только тогда»?",
+    "options": [
+      {
+        "text": "<=>",
+        "isCorrect": true
+      },
+      {
+        "text": "!",
+        "isCorrect": false
+      },
+      {
+        "text": ":",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 351,
+    "question": "Конъюнкция - это",
+    "options": [
+      {
+        "text": "логическое умножение",
+        "isCorrect": true
+      },
+      {
+        "text": "логическое сложение",
+        "isCorrect": false
+      },
+      {
+        "text": "равносильность",
+        "isCorrect": false
+      },
+      {
+        "text": "логическое следствие",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 352,
+    "question": "Логическое следствие - это",
+    "options": [
+      {
+        "text": "импликация",
+        "isCorrect": true
+      },
+      {
+        "text": "конъюнкция",
+        "isCorrect": false
+      },
+      {
+        "text": "дизъюнкция",
+        "isCorrect": false
+      },
+      {
+        "text": "эквиваленция",
+        "isCorrect": false
+      },
+      {
+        "text": "отрицание",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 353,
+    "question": "Равносильность - это",
+    "options": [
+      {
+        "text": "эквиваленция",
+        "isCorrect": true
+      },
+      {
+        "text": "импликация",
+        "isCorrect": false
+      },
+      {
+        "text": "конъюнкция",
+        "isCorrect": false
+      },
+      {
+        "text": "дизъюнкция",
+        "isCorrect": false
+      },
+      {
+        "text": "отрицание",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 354,
+    "question": "Логическое сложение - это",
+    "options": [
+      {
+        "text": "дизъюнкция",
+        "isCorrect": true
+      },
+      {
+        "text": "импликация",
+        "isCorrect": false
+      },
+      {
+        "text": "эквиваленция",
+        "isCorrect": false
+      },
+      {
+        "text": "конъюнкция",
+        "isCorrect": false
+      },
+      {
+        "text": "отрицание",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 355,
+    "question": "Логическое умножение - это",
+    "options": [
+      {
+        "text": "конъюнкция",
+        "isCorrect": true
+      },
+      {
+        "text": "дизъюнкция",
+        "isCorrect": false
+      },
+      {
+        "text": "импликация",
+        "isCorrect": false
+      },
+      {
+        "text": "эквиваленция",
+        "isCorrect": false
+      },
+      {
+        "text": "отрицание",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 356,
+    "question": "Найти закон, который не относится к законам логики",
+    "options": [
+      {
+        "text": "закон импликации",
+        "isCorrect": true
+      },
+      {
+        "text": "закон противоречия",
+        "isCorrect": false
+      },
+      {
+        "text": "закон исключения третьего",
+        "isCorrect": false
+      },
+      {
+        "text": "закон тождества",
+        "isCorrect": false
+      },
+      {
+        "text": "закон двойного отрицания",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 357,
+    "question": "Высказывание называется элементарным или простым, если",
+    "options": [
+      {
+        "text": "любая часть этого высказывания не является высказыванием",
+        "isCorrect": true
+      },
+      {
+        "text": "оно состоит из одного предложения",
+        "isCorrect": false
+      },
+      {
+        "text": "любая часть этого высказывания - высказывание",
+        "isCorrect": false
+      },
+      {
+        "text": "оно состоит из одного слова",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 358,
+    "question": "Если для всех наборов значений переменных формула принимает одно и тоже значение истинности, равное 0, то ее называют",
+    "options": [
+      {
+        "text": "тождественно- ложной",
+        "isCorrect": true
+      },
+      {
+        "text": "тождественно-истинной",
+        "isCorrect": false
+      },
+      {
+        "text": "тавтологией",
+        "isCorrect": false
+      },
+      {
+        "text": "подформулой",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 359,
+    "question": "Формула называется тавтологией, если для всех наборов значений переменных",
+    "options": [
+      {
+        "text": "формула принимает одно и тоже значение истинности, равное 1",
+        "isCorrect": true
+      },
+      {
+        "text": "формула принимает одно и тоже значение, равное 0",
+        "isCorrect": false
+      },
+      {
+        "text": "формула верна",
+        "isCorrect": false
+      },
+      {
+        "text": "формула принимает значение истинности, равное 1или 0",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 360,
+    "question": "Дизъюнкция читается как",
+    "options": [
+      {
+        "text": "«А или В»",
+        "isCorrect": true
+      },
+      {
+        "text": "«А и В»",
+        "isCorrect": false
+      },
+      {
+        "text": "«если А, то В»",
+        "isCorrect": false
+      },
+      {
+        "text": "«не А»",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 361,
+    "question": "Всякое утверждение, о котором можно определенно, объективно и однозначно сказать истинно оно или ложно",
+    "options": [
+      {
+        "text": "высказывание",
+        "isCorrect": true
+      },
+      {
+        "text": "логика",
+        "isCorrect": false
+      },
+      {
+        "text": "функция истинности",
+        "isCorrect": false
+      },
+      {
+        "text": "математическая логика",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 362,
+    "question": "Если А - множество всех книг во всех библиотеках России, а В - множество всех книг в библиотеке МГУ по различным отделам науки и искусства, тогда А\\В есть множество …",
+    "options": [
+      {
+        "text": "всех книг в библиотеках России без книг по различным отделам науки и искусства в МГУ",
+        "isCorrect": true
+      },
+      {
+        "text": "книг по искусству в библиотеке МГУ",
+        "isCorrect": false
+      },
+      {
+        "text": "всех книг в российских библиотеках",
+        "isCorrect": false
+      },
+      {
+        "text": "книг в библиотеке МГУ по искусству и науке, кроме математических",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 363,
+    "question": "Символ «∪» означает:",
+    "options": [
+      {
+        "text": "разность",
+        "isCorrect": true
+      },
+      {
+        "text": "пересечение",
+        "isCorrect": false
+      },
+      {
+        "text": "объединение",
+        "isCorrect": false
+      },
+      {
+        "text": "дополнение",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 364,
+    "question": "Композиция функций gf, если f(x)=2x и g(x)=1+x равна:",
+    "options": [
+      {
+        "text": "2+2x",
+        "isCorrect": true
+      },
+      {
+        "text": "2х-2",
+        "isCorrect": false
+      },
+      {
+        "text": "х-1",
+        "isCorrect": false
+      },
+      {
+        "text": "х+2",
+        "isCorrect": false
+      },
+      {
+        "text": "нет правильного ответа",
+        "isCorrect": false
+      }
+    ]
+  }
+]
