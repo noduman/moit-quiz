@@ -19,8 +19,12 @@
         </button>
 
         <div class="topbar-actions">
+          <button class="pill-btn search-nav-btn" id="searchNavBtn" type="button" title="Поиск по вопросам (Ctrl+K или /)">
+            <span aria-hidden="true">🔍</span>
+            <span class="nav-label">Поиск</span>
+          </button>
           <button class="pill-btn" id="mistakesNavBtn" type="button">
-            <span>Работа над ошибками</span>
+            <span class="nav-label">Ошибки</span>
             <span class="badge badge-danger" id="mistakesCountBadge">0</span>
           </button>
           <button
@@ -114,6 +118,9 @@
           <div class="actions-stack">
             <button class="btn btn-primary btn-lg" id="startBtn" type="button">
               Начать
+            </button>
+            <button class="btn btn-secondary btn-lg" id="startSearchFromHomeBtn" type="button">
+              🔍 Поиск по вопросам и ответам
             </button>
             <button class="btn btn-secondary btn-lg hidden" id="resumeBtn" type="button">
               Продолжить прошлую попытку
@@ -253,6 +260,69 @@
               ← На главную
             </button>
             <span class="muted small" id="mistakesFooterInfo"></span>
+          </div>
+        </section>
+
+        <!-- SEARCH VIEW -->
+        <section class="card view hidden" id="searchView">
+          <div class="search-header">
+            <div>
+              <h2>Поиск по вопросам</h2>
+              <p class="muted small">
+                Ищет по тексту вопроса, вариантам и номеру (#224). Понимает кириллицу и латиницу (А=A, Х=X, ё=е).
+              </p>
+            </div>
+            <button class="btn btn-ghost btn-sm" id="backHomeFromSearchBtn" type="button">
+              ← На главную
+            </button>
+          </div>
+
+          <div class="search-bar-sticky">
+            <div class="search-input-wrap">
+              <span class="search-input-icon" aria-hidden="true">🔍</span>
+              <input
+                type="search"
+                id="searchInput"
+                class="search-input"
+                placeholder="Например: булеан, де моргана, sin, #224..."
+                autocomplete="off"
+                spellcheck="false"
+                enterkeyhint="search"
+              />
+              <button
+                type="button"
+                id="searchClearBtn"
+                class="search-clear-btn hidden"
+                aria-label="Очистить поиск"
+                title="Очистить"
+              >
+                ×
+              </button>
+            </div>
+
+            <div class="search-meta-row">
+              <span class="muted small" id="searchCountText">Показано: 0</span>
+              <label class="search-opt-toggle">
+                <input type="checkbox" id="searchShowAllOptsToggle" />
+                <span>Показывать все варианты</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="empty-state hidden" id="searchEmpty">
+            <div class="empty-icon" aria-hidden="true">🔎</div>
+            <h3>Ничего не найдено</h3>
+            <p class="muted">
+              Попробуйте другое слово, сокращение или часть формулы.
+            </p>
+          </div>
+
+          <div class="search-results" id="searchResults"></div>
+
+          <div class="search-more-wrap hidden" id="searchMoreWrap">
+            <button type="button" class="btn btn-secondary" id="searchMoreBtn">
+              Показать ещё
+            </button>
           </div>
         </section>
       </main>
