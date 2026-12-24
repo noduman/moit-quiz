@@ -9,6 +9,7 @@
 
   const el = {
     homeBtn: document.getElementById("homeBtn"),
+    searchNavBtn: document.getElementById("searchNavBtn"),
     mistakesNavBtn: document.getElementById("mistakesNavBtn"),
     mistakesCountBadge: document.getElementById("mistakesCountBadge"),
     themeToggleBtn: document.getElementById("themeToggleBtn"),
@@ -32,6 +33,7 @@
     resetCycleBtn: document.getElementById("resetCycleBtn"),
     cycleProgressBar: document.getElementById("cycleProgressBar"),
     startBtn: document.getElementById("startBtn"),
+    startSearchFromHomeBtn: document.getElementById("startSearchFromHomeBtn"),
     resumeBtn: document.getElementById("resumeBtn"),
     startMistakesFromHomeBtn: document.getElementById("startMistakesFromHomeBtn"),
 
@@ -76,10 +78,25 @@
     mistakesList: document.getElementById("mistakesList"),
     backHomeFromMistakesBtn: document.getElementById("backHomeFromMistakesBtn"),
     mistakesFooterInfo: document.getElementById("mistakesFooterInfo"),
+
+    searchView: document.getElementById("searchView"),
+    backHomeFromSearchBtn: document.getElementById("backHomeFromSearchBtn"),
+    searchInput: document.getElementById("searchInput"),
+    searchClearBtn: document.getElementById("searchClearBtn"),
+    searchCountText: document.getElementById("searchCountText"),
+    searchShowAllOptsToggle: document.getElementById("searchShowAllOptsToggle"),
+    searchEmpty: document.getElementById("searchEmpty"),
+    searchResults: document.getElementById("searchResults"),
+    searchMoreWrap: document.getElementById("searchMoreWrap"),
+    searchMoreBtn: document.getElementById("searchMoreBtn"),
   };
 
   let allQuestions = [];
   let questionsById = new Map();
+  let searchIndex = [];
+  let searchMatches = [];
+  let searchLimit = 40;
+  let searchShowAllOpts = false;
   let selectedCount = 0; // 0 = all
   let mistakesMap = new Map(); // id -> { id, lastWrongText, wrongCount, updatedAt }
   let seenIds = new Set(); // answered question IDs in the current no-repeat cycle
@@ -262,6 +279,7 @@
     el.quizView.classList.toggle("hidden", name !== "quiz");
     el.resultsView.classList.toggle("hidden", name !== "results");
     el.mistakesView.classList.toggle("hidden", name !== "mistakes");
+    el.searchView.classList.toggle("hidden", name !== "search");
     el.clearConfirmBar.classList.add("hidden");
     window.scrollTo({ top: 0, behavior: "instant" });
   }
@@ -734,6 +752,233 @@
     showView("mistakes");
   }
 
+  // ---- SEARCH ----
+  const HOMOGLYPHS = {
+    а: "a", в: "b", с: "c", е: "e", н: "h", к: "k", м: "m", о: "o", р: "p", т: "t", х: "x", у: "y", ё: "е",
+  };
+
+  function normalizeText(str) {
+    let out = "";
+    const low = String(str || "").toLowerCase();
+    for (let i = 0; i < low.length; i++) {
+      const ch = low[i];
+      out += HOMOGLYPHS[ch] || ch;
+    }
+    return out.replace(/\s+/g, " ").trim();
+  }
+
+  function compactText(normStr) {
+    return normStr.replace(/[\s∘•·]+/g, "");
+  }
+
+  function buildSearchIndex() {
+    searchIndex = allQuestions.map((q) => {
+      const normQ = normalizeText(q.question);
+      const normOpts = q.options.map((o) => normalizeText(o.text)).join(" \n ");
+      const normAll = `${normQ} \n ${normOpts}`;
+      return {
+        q,
+        idStr: String(q.id),
+        normQ,
+        normOpts,
+        normAll,
+        compactQ: compactText(normQ),
+        compactAll: compactText(normAll),
+      };
+    });
+  }
+
+  function appendHighlighted(container, text, tokens) {
+    if (!tokens || tokens.length === 0) {
+      container.textContent = text;
+      return;
+    }
+    const low = String(text || "");
+    const normChars = [];
+    for (let i = 0; i < low.length; i++) {
+      const c = low[i].toLowerCase();
+      normChars.push(HOMOGLYPHS[c] || c);
+    }
+    const normStr = normChars.join("");
+    const ranges = [];
+    for (const tok of tokens) {
+      if (!tok || tok.length < 1) continue;
+      let start = 0;
+      while (start < normStr.length) {
+        const pos = normStr.indexOf(tok, start);
+        if (pos === -1) break;
+        ranges.push([pos, pos + tok.length]);
+        start = pos + tok.length;
+      }
+    }
+    if (ranges.length === 0) {
+      container.textContent = text;
+      return;
+    }
+    ranges.sort((a, b) => a[0] - b[0]);
+    const merged = [ranges[0]];
+    for (let i = 1; i < ranges.length; i++) {
+      const prev = merged[merged.length - 1];
+      if (ranges[i][0] <= prev[1]) {
+        prev[1] = Math.max(prev[1], ranges[i][1]);
+      } else {
+        merged.push(ranges[i]);
+      }
+    }
+    let cursor = 0;
+    for (const [s, e] of merged) {
+      if (s > cursor) {
+        container.appendChild(document.createTextNode(text.slice(cursor, s)));
+      }
+      const mark = document.createElement("mark");
+      mark.textContent = text.slice(s, e);
+      container.appendChild(mark);
+      cursor = e;
+    }
+    if (cursor < text.length) {
+      container.appendChild(document.createTextNode(text.slice(cursor)));
+    }
+  }
+
+  function runSearch(resetLimit = true) {
+    const rawQuery = el.searchInput.value;
+    el.searchClearBtn.classList.toggle("hidden", rawQuery.length === 0);
+    if (resetLimit) searchLimit = 40;
+
+    const trimmed = rawQuery.trim();
+    const idMatch = trimmed.match(/^#(\d+)$/);
+    const normQuery = normalizeText(trimmed);
+    const tokens = idMatch
+      ? []
+      : normQuery
+          .split(" ")
+          .map((t) => t.trim())
+          .filter(Boolean);
+
+    if (!trimmed) {
+      searchMatches = searchIndex.map((item) => ({ item, score: 0 }));
+    } else if (idMatch) {
+      const targetId = idMatch[1];
+      searchMatches = searchIndex
+        .filter((item) => item.idStr === targetId)
+        .map((item) => ({ item, score: 100 }));
+    } else {
+      const hits = [];
+      for (const item of searchIndex) {
+        const allMatch = tokens.every((t) => {
+          if (item.normAll.includes(t)) return true;
+          const ct = compactText(t);
+          return ct.length >= 2 && item.compactAll.includes(ct);
+        });
+        if (!allMatch) continue;
+        let score = 0;
+        if (item.idStr === trimmed) score += 100;
+        if (item.normQ.includes(normQuery)) score += 20;
+        else if (item.compactQ.includes(compactText(normQuery))) score += 12;
+        const inQ = tokens.filter((t) => item.normQ.includes(t) || (compactText(t).length >= 2 && item.compactQ.includes(compactText(t)))).length;
+        score += inQ * 5;
+        if (item.normQ.startsWith(tokens[0])) score += 8;
+        hits.push({ item, score });
+      }
+      hits.sort((a, b) => b.score - a.score || a.item.q.id - b.item.q.id);
+      searchMatches = hits;
+    }
+
+    renderSearchResults(tokens);
+  }
+
+  function renderSearchResults(tokens) {
+    el.searchResults.innerHTML = "";
+    const total = searchMatches.length;
+    el.searchEmpty.classList.toggle("hidden", total > 0);
+    const shown = searchMatches.slice(0, searchLimit);
+
+    el.searchCountText.textContent =
+      total === 0
+        ? "Совпадений нет"
+        : el.searchInput.value.trim()
+          ? `Найдено: ${total}${shown.length < total ? ` (показано ${shown.length})` : ""}`
+          : `Всего вопросов: ${total} (показано ${shown.length})`;
+
+    el.searchMoreWrap.classList.toggle("hidden", shown.length >= total);
+    if (shown.length < total) {
+      const left = total - shown.length;
+      el.searchMoreBtn.textContent = `Показать ещё (${Math.min(40, left)} из ${left})`;
+    }
+
+    const frag = document.createDocumentFragment();
+    for (const { item } of shown) {
+      const q = item.q;
+      const card = document.createElement("div");
+      card.className = "search-card";
+
+      const head = document.createElement("div");
+      head.className = "search-card-head";
+
+      const qTitle = document.createElement("div");
+      qTitle.className = "search-q";
+      appendHighlighted(qTitle, q.question, tokens);
+
+      const qid = document.createElement("span");
+      qid.className = "search-qid";
+      qid.textContent = `#${q.id}`;
+
+      head.appendChild(qTitle);
+      head.appendChild(qid);
+      card.appendChild(head);
+
+      if (q.diagram && VENN_SVGS[q.diagram]) {
+        const dBox = document.createElement("div");
+        dBox.className = "diagram-box search-diagram";
+        dBox.innerHTML = VENN_SVGS[q.diagram];
+        card.appendChild(dBox);
+      }
+
+      const correctOpt = q.options.find((o) => o.isCorrect);
+      const ansBox = document.createElement("div");
+      ansBox.className = "search-correct-box";
+      ansBox.appendChild(document.createTextNode("✓ "));
+      appendHighlighted(ansBox, correctOpt ? correctOpt.text : "—", tokens);
+      card.appendChild(ansBox);
+
+      const allOptsDiv = document.createElement("div");
+      allOptsDiv.className = searchShowAllOpts ? "search-all-opts" : "search-all-opts hidden";
+      q.options.forEach((opt) => {
+        const optEl = document.createElement("div");
+        optEl.className = opt.isCorrect ? "search-opt-item correct" : "search-opt-item";
+        optEl.appendChild(document.createTextNode(opt.isCorrect ? "✓ " : "• "));
+        appendHighlighted(optEl, opt.text, tokens);
+        allOptsDiv.appendChild(optEl);
+      });
+      card.appendChild(allOptsDiv);
+
+      if (!searchShowAllOpts) {
+        const footer = document.createElement("div");
+        footer.className = "search-card-footer";
+        const toggleBtn = document.createElement("button");
+        toggleBtn.type = "button";
+        toggleBtn.className = "text-btn";
+        toggleBtn.textContent = "Все варианты";
+        toggleBtn.addEventListener("click", () => {
+          const isHidden = allOptsDiv.classList.toggle("hidden");
+          toggleBtn.textContent = isHidden ? "Все варианты" : "Скрыть варианты";
+        });
+        footer.appendChild(toggleBtn);
+        card.appendChild(footer);
+      }
+
+      frag.appendChild(card);
+    }
+
+    el.searchResults.appendChild(frag);
+  }
+
+  function openSearchView() {
+    showView("search");
+    runSearch(true);
+    setTimeout(() => el.searchInput.focus(), 0);
+  }
+
   async function loadQuestions() {
     showView("loading");
     try {
@@ -747,6 +992,7 @@
       }
       allQuestions = data;
       questionsById = new Map(data.map((q) => [q.id, q]));
+      buildSearchIndex();
       loadPrefs();
       loadMistakes();
       loadSeen();
@@ -761,9 +1007,27 @@
 
   // Event listeners
   el.homeBtn.addEventListener("click", () => renderStartView());
+  el.searchNavBtn.addEventListener("click", () => openSearchView());
   el.mistakesNavBtn.addEventListener("click", () => renderMistakesView());
   el.themeToggleBtn.addEventListener("click", () => toggleTheme());
   el.retryLoadBtn.addEventListener("click", () => loadQuestions());
+
+  el.startSearchFromHomeBtn.addEventListener("click", () => openSearchView());
+  el.backHomeFromSearchBtn.addEventListener("click", () => renderStartView());
+  el.searchInput.addEventListener("input", () => runSearch(true));
+  el.searchClearBtn.addEventListener("click", () => {
+    el.searchInput.value = "";
+    runSearch(true);
+    el.searchInput.focus();
+  });
+  el.searchShowAllOptsToggle.addEventListener("change", () => {
+    searchShowAllOpts = el.searchShowAllOptsToggle.checked;
+    runSearch(false);
+  });
+  el.searchMoreBtn.addEventListener("click", () => {
+    searchLimit += 40;
+    runSearch(false);
+  });
 
   el.countSelector.addEventListener("click", (e) => {
     const btn = e.target.closest(".seg-btn");
@@ -815,10 +1079,35 @@
   el.goStartFromEmptyBtn.addEventListener("click", () => renderStartView());
   el.backHomeFromMistakesBtn.addEventListener("click", () => renderStartView());
 
-  // Keyboard shortcuts during quiz
+  // Keyboard shortcuts
   document.addEventListener("keydown", (e) => {
+    const isTyping =
+      e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA");
+
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+      e.preventDefault();
+      openSearchView();
+      return;
+    }
+
+    if (e.key === "/" && !isTyping && currentView !== "search" && allQuestions.length > 0) {
+      e.preventDefault();
+      openSearchView();
+      return;
+    }
+
+    if (e.key === "Escape" && currentView === "search") {
+      if (el.searchInput.value) {
+        el.searchInput.value = "";
+        runSearch(true);
+      } else {
+        renderStartView();
+      }
+      return;
+    }
+
     if (currentView !== "quiz" || !activeSession) return;
-    if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA")) {
+    if (isTyping) {
       return;
     }
 
